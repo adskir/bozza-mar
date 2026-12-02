@@ -1072,3 +1072,5 @@ body{background:var(--hm-ivory)}
   .he-card .he-pass{margin-top:12px}
 }
 .chi-lead b{color:var(--hm-ink)}
+/* 2.12 richieste di Mar: tolta la foto Timbeando accanto ai premi */
+.f-win{grid-template-columns:minmax(0,1fr)}
