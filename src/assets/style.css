@@ -1048,3 +1048,27 @@ body{background:var(--hm-ivory)}
   .hdoor-text{padding:16px 0 16px 20px}
   .hdoor p{font-size:13px;max-width:13.5em;line-height:1.25}
 }
+
+/* 2.12 richieste di Mar: tolto "2019 inizia a insegnare", 4 riquadri */
+.f-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.f-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.f-stats div:last-child{grid-column:auto}}
+
+/* 2.12 richieste di Mar: eventi attivi (stile copertina Google: navy + oro) */
+.home-eventi{padding:4vw 0 2vw}
+.he-title{text-align:center;color:var(--hm-ink);font-weight:800;font-size:clamp(26px,2.6vw,40px);margin:0 0 2vw}
+.he-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4vw}
+.he-card{background:var(--hm-navy);color:var(--hm-ivory);border-radius:1.5vw;padding:2.4vw 2.6vw;border-top:4px solid var(--hm-gold)}
+.he-card h3{margin:0 0 .8vw;color:#fff;font-weight:800;font-size:clamp(20px,1.9vw,30px);line-height:1.15}
+.he-card p{margin:.35vw 0 0;font-size:clamp(15px,1.25vw,19px);color:rgba(250,245,241,.88)}
+.he-card .he-pass{margin-top:1.2vw;display:inline-block;color:var(--hm-gold);font-weight:700}
+@media(max-width:860px){
+  .home-eventi{padding:28px 0 8px}
+  .home-eventi .wrap{padding:0 9px}
+  .he-title{font-size:24px;margin-bottom:16px}
+  .he-grid{grid-template-columns:1fr;gap:14px}
+  .he-card{border-radius:12px;padding:20px}
+  .he-card h3{font-size:20px;margin-bottom:8px}
+  .he-card p{font-size:15px;margin-top:4px}
+  .he-card .he-pass{margin-top:12px}
+}
+.chi-lead b{color:var(--hm-ink)}

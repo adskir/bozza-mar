@@ -202,7 +202,7 @@
   const k = matchMedia("(max-width: 860px)").matches ? "m" : "d";
   v.poster = v.dataset[k + "Poster"];
   [["mp4", v.dataset[k + "Mp4"]], ["webm", v.dataset[k + "Webm"]]].forEach(([t, s]) => { const so = document.createElement("source"); so.src = s; so.type = "video/" + t; v.appendChild(so); });
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  /* 2.12: parte per tutti, anche con "riduci animazioni" attivo (richiesta di Kirill) */
   v.muted = true; v.defaultMuted = true; v.playsInline = true;
   v.preload = "auto"; v.load();
   const go = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
