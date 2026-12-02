@@ -1038,3 +1038,13 @@ body{background:var(--hm-ivory)}
   .hh-facts li+li::before{margin-right:8px}
 }
 @media(max-width:860px){.home-hero .wrap{align-items:stretch}.home-hero .hh-text{width:100%}}
+
+/* 2.12 richieste di Mar: testo card più lungo ("Il tuo percorso di danza") */
+.hdoor{height:auto;min-height:17.7vw}
+.hdoor-text{padding:1.6vw 0 1.6vw 2.6vw}
+.hdoor p{font-size:clamp(15px,1.35vw,22px);max-width:15.5em}
+@media(max-width:860px){
+  .hdoor{height:auto;min-height:176px}
+  .hdoor-text{padding:16px 0 16px 20px}
+  .hdoor p{font-size:13px;max-width:13.5em;line-height:1.25}
+}
