@@ -1,7 +1,7 @@
 name: Build and deploy site
 
-# Push in main -> build Eleventy -> upload via FTP to OVH (folder /marlacriolla/).
-# OVH Git is not available on the Perso plan for new sites (limit 1 repo), so we deploy via FTP.
+# Push in main -> build Eleventy -> upload via SFTP to OVH (folder /marlacriolla/).
+# OVH Git is not available on the Perso plan for new sites (limit 1 repo), so we deploy via SFTP (OVH does not support FTPS).
 # Secrets (Settings -> Secrets and variables -> Actions): FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
 
 on:
@@ -31,12 +31,12 @@ jobs:
       - name: Build site with Eleventy
         run: npm run build
 
-      - name: Upload to OVH via FTP (only changed files)
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          local-dir: ./_site/
-          server-dir: ./marlacriolla/
+      - name: Upload to OVH via SFTP
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          # No --delete: files are only added/overwritten, nothing outside ./marlacriolla/ is touched
+          lftp -u "$FTP_USERNAME,$FTP_PASSWORD" "sftp://$FTP_SERVER" -e "set sftp:auto-confirm yes; set net:max-retries 2; set net:timeout 30; mirror -R --parallel=4 --verbose ./_site/ ./marlacriolla/; bye"
