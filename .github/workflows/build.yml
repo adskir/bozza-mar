@@ -1,11 +1,17 @@
 name: Build and deploy site
 
+# Push in main -> build Eleventy -> upload via FTP to OVH (folder /marlacriolla/).
+# OVH Git is not available on the Perso plan for new sites (limit 1 repo), so we deploy via FTP.
+# Secrets (Settings -> Secrets and variables -> Actions): FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
-permissions:
-  contents: write
+concurrency:
+  group: deploy
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -25,9 +31,12 @@ jobs:
       - name: Build site with Eleventy
         run: npm run build
 
-      - name: Deploy built site to "dist" branch
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Upload to OVH via FTP (only changed files)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./_site
-          publish_branch: dist
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./_site/
+          server-dir: ./marlacriolla/
