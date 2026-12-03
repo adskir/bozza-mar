@@ -1,0 +1,19 @@
+# Hosting OVH (dal 3.12.2026). Sostituisce i redirect e le intestazioni di netlify.toml / _headers.
+RewriteEngine On
+
+# Dominio principale: https://marlacriolla.com
+# www.marlacriolla.com, marlacriolla.it, www.marlacriolla.it -> marlacriolla.com (301)
+RewriteCond %{HTTP_HOST} !^marlacriolla\.com$ [NC]
+RewriteRule ^(.*)$ https://marlacriolla.com/$1 [R=301,L]
+
+# http -> https
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://marlacriolla.com/$1 [R=301,L]
+
+# Viaja con MAR è diventata «Congressi e festival» (26.11)
+RewriteRule ^viaja-con-mar(/.*)?$ /congressi-e-festival/ [R=301,L]
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
