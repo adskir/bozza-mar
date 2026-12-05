@@ -2,7 +2,7 @@ name: Build and deploy site
 
 # Push in main -> build Eleventy -> upload via SFTP to OVH (folder /marlacriolla/).
 # OVH Git is not available on the Perso plan for new sites (limit 1 repo), so we deploy via SFTP (OVH does not support FTPS).
-# Secrets (Settings -> Secrets and variables -> Actions): FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+# Secrets in environment 'production' (Settings -> Environments, branch main only): FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
 
 on:
   push:
@@ -16,6 +16,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Secrets live in the 'production' environment, allowed only for the main branch
+    environment: production
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
