@@ -2,12 +2,59 @@
 layout: base.njk
 permalink: /congressi-e-festival/
 title: "Congressi e festival di salsa e timba · Mar La Criolla"
-description: "Congressi e festival di salsa e timba con Mar La Criolla. Pagina in arrivo."
+description: "Congressi e festival di salsa e timba selezionati da Mar La Criolla: vivili in libertà o condividi alcuni momenti in gruppo. Prossimi viaggi e pass disponibili."
 ---
-<section class="wip">
+<section class="cg-hero">
+  <div class="cg-hero-img" aria-hidden="true"><img src="/foto/el-timbon.jpg" alt=""></div>
   <div class="wrap">
-    <h1>Congressi e festival</h1>
-    <p class="wip-note">Questa pagina è in preparazione. Nel frattempo scrivimi per date e informazioni.</p>
-    <a class="btn" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni su congressi e festival.' | waText }}" target="_blank" rel="noopener">Scrivimi</a>
+    <div class="cg-hero-text">
+      <p class="cg-kick">Congressi e festival</p>
+      <h1>La danza ti porta lontano. Vivi il congresso a modo tuo.</h1>
+      <p class="cg-sub">Scopri congressi selezionati da Mar e scegli come viverli: con la libertà di seguire il tuo ritmo o condividendo alcuni momenti in gruppo.</p>
+      <a class="btn cg-btn" href="#viaggi">Esplora i viaggi <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cg-rituale">
+  <div class="wrap">
+    <h2 class="cg-title">Il rituale del viaggio</h2>
+    <p class="cg-lead">Dalla scelta del pass ai momenti da condividere, ogni dettaglio ti aiuta a partire con più chiarezza.</p>
+    <div class="cg-grid2">
+      <article class="cg-card">
+        <div class="cg-card-img"><img src="/foto/timba-en-el-ring.jpg" alt="Mar La Criolla balla al Timbeando Festival" loading="lazy"></div>
+        <div class="cg-card-body">
+          <h3>Vivi il congresso in libertà</h3>
+          <p>Costruisci la tua esperienza, momento dopo momento. Ti aiuto a orientarti tra full pass, lezioni e serate, con idee anche per esplorare la città quando vuoi prenderti una pausa dalla pista.</p>
+          <span class="cg-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Il tuo ritmo, la tua esperienza</span>
+        </div>
+      </article>
+      <article class="cg-card">
+        <div class="cg-card-img"><img src="/foto/flashmob-montjuic.jpg" alt="Mar La Criolla guida un flashmob a Montjuïc, Barcellona" loading="lazy"></div>
+        <div class="cg-card-body">
+          <h3>Condividilo in gruppo</h3>
+          <p>Entra nel ritmo insieme a noi: workshop, pista e momenti da ricordare, con occasioni per ritrovarci durante il congresso.</p>
+          <span class="cg-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6M15 14.6c2.4-.2 4.6 1.1 5.3 4"/></svg>Solo quando la presenza di Mar è confermata</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cg-viaggi" id="viaggi">
+  <div class="wrap">
+    <h2 class="cg-title">I prossimi viaggi di danza</h2>
+    <div class="cg-grid2">
+      {% for e in eventi %}
+      <article class="he-card cg-ev">
+        <h3>{{ e.nome }}</h3>
+        <p class="he-meta">{{ e.luogo }} · {{ e.date }}</p>
+        {% if e.hotel %}<p class="he-hotel">{{ e.hotel }}</p>{% endif %}
+        <p class="he-pass">{{ e.pass }}</p>
+        {% set waMsg = 'Ciao Mar! Vorrei informazioni su ' ~ e.nome ~ '.' %}
+        <a class="btn cg-btn" href="{% if e.link %}{{ e.link }}{% else %}https://wa.me/{{ site.whatsapp }}?text={{ waMsg | waText }}{% endif %}" target="_blank" rel="noopener">Scopri l'evento <span aria-hidden="true">→</span></a>
+      </article>
+      {% endfor %}
+    </div>
   </div>
 </section>

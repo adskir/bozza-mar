@@ -32,21 +32,48 @@ schema: {"@context":"https://schema.org","@type":"Service","name":"Lezioni priva
   </div>
 </section>
 
+<section class="home-voci" id="recensioni">
+  <div class="wrap">
+    <h2 class="hv-title">Dicono di me</h2>
+    <div class="hv-google">
+      <div class="hv-g-head">
+        <span class="hv-g-logo" aria-hidden="true">G</span>
+        <div><b>Recensioni Google</b><small>Mar La Criolla · Bari</small></div>
+      </div>
+      <div class="hv-g-grid" aria-label="Le recensioni Google arriveranno presto">
+        {% for i in [1,2,3] %}<div class="hv-skel" aria-hidden="true"><span class="sk-stars">★★★★★</span><span class="sk-l"></span><span class="sk-l"></span><span class="sk-l short"></span><span class="sk-who"><i></i><span class="sk-l tiny"></span></span></div>{% endfor %}
+      </div>
+      <p class="hv-g-note">Le prime recensioni su Google arriveranno presto.</p>
+    </div>
+    <div class="hv-videos">
+      {% set vids = [
+        { id: "YhHdgQaahxQ", t: "Percorso personalizzato di salsa a Bari" },
+        { id: "M_O7McigrTM", t: "Lezioni private a Bari" }
+      ] %}
+      {% for v in vids %}
+      <figure class="hv-vid" data-yt="{{ v.id }}">
+        <button type="button" class="hv-play" aria-label="Guarda la testimonianza: {{ v.t }}">
+          <span class="hv-ring" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="hv-cap"><small>Testimonianza</small><b>{{ v.t }}</b></span>
+        </button>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="home-eventi" id="eventi">
   <div class="wrap">
     <h2 class="he-title">I prossimi viaggi di danza</h2>
     <div class="he-grid">
+      {% for e in eventi %}
       <article class="he-card">
-        <h3>Timbeando y Mambo Festival</h3>
-        <p class="he-meta">Santa Susanna, Spagna · 5–7 marzo 2027</p>
-        <p class="he-pass">20 pass disponibili</p>
+        <h3>{{ e.nome }}</h3>
+        <p class="he-meta">{{ e.luogo }} · {{ e.date }}</p>
+        {% if e.hotel %}<p class="he-hotel">{{ e.hotel }}</p>{% endif %}
+        <p class="he-pass">{{ e.pass }}</p>
       </article>
-      <article class="he-card">
-        <h3>Mi Habana Baila Festival</h3>
-        <p class="he-meta">Portorož, Slovenia · 9–11 aprile 2027</p>
-        <p class="he-hotel">Grand Hotel Bernardin ★★★★★</p>
-        <p class="he-pass">20 pass disponibili</p>
-      </article>
+      {% endfor %}
     </div>
   </div>
 </section>
