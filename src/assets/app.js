@@ -59,6 +59,13 @@
     });
   }
 
+  /* testimonianze: il video YouTube si carica solo al clic (senza cookie) */
+  $$(".hv-vid[data-yt]").forEach((f) => {
+    f.querySelector(".hv-play").addEventListener("click", () => {
+      f.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.yt}?autoplay=1&rel=0&playsinline=1" title="Testimonianza" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    });
+  });
+
   /* avviso cookie: si mostra finché non viene chiuso */
   const ck = $("#cookie");
   if (ck) {
