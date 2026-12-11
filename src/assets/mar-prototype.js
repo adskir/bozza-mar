@@ -78,15 +78,12 @@
   }
   const welcome = $("#v2Welcome"), skip = $("#v2WelcomeSkip");
   if (welcome && skip) {
-    let seen = false;
-    try { seen = sessionStorage.getItem("mar-v2-welcome-seen") === "1"; } catch (_) {}
     let timerId;
     const close = () => {
       welcome.hidden = true;
       clearTimeout(timerId);
-      try { sessionStorage.setItem("mar-v2-welcome-seen", "1"); } catch (_) {}
     };
-    if (!reduced.matches && !seen) {
+    if (!reduced.matches) {
       welcome.hidden = false;
       timerId = setTimeout(close, 8000);
       skip.addEventListener("click", close, {once:true});
