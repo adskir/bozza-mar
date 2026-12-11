@@ -1074,3 +1074,213 @@ body{background:var(--hm-ivory)}
 .chi-lead b{color:var(--hm-ink)}
 /* 2.12 richieste di Mar: tolta la foto Timbeando accanto ai premi */
 .f-win{grid-template-columns:minmax(0,1fr)}
+
+/* 11.12.2026 richiesta di Mar: prototipo privato Mar La Criolla */
+@font-face{font-family:"Cormorant Garamond";src:url("/assets/fonts/cormorant-garamond-latin-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Montserrat;src:url("/assets/fonts/montserrat-latin-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Montserrat;src:url("/assets/fonts/montserrat-latin-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Montserrat;src:url("/assets/fonts/montserrat-latin-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montserrat,Arial,sans-serif}
+.v2-page *{box-sizing:border-box}
+.v2-page h1,.v2-page h2,.v2-page h3,.v2-page blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.04}
+.v2-page h1{font-size:clamp(44px,6.1vw,76px);margin:0 0 24px}
+.v2-page h2{font-size:clamp(38px,5vw,58px);margin:0 0 22px}
+.v2-page h3{font-size:clamp(26px,3vw,34px);margin:0 0 14px}
+.v2-page p{margin:0 0 18px}
+.v2-page img,.v2-page video{display:block;max-width:100%}
+.v2-page a{color:inherit}
+.v2-skip{position:fixed;top:-100px;left:12px;z-index:1000;background:#F6EFE3;color:#3B2318;padding:12px 16px}
+.v2-skip:focus{top:12px}
+.v2-header{position:absolute;z-index:20;top:0;left:0;right:0;padding:24px clamp(20px,5vw,70px)}
+.v2-header-inner{display:flex;align-items:center;gap:32px;max-width:1450px;margin:auto}
+.v2-logo img{width:142px;max-height:70px;object-fit:contain}
+.v2-menu-wrap{position:relative}
+.v2-menu-toggle{border:0;background:transparent;color:inherit;text-transform:uppercase;letter-spacing:.14em;font:500 12px Montserrat,sans-serif;cursor:pointer;padding:14px 0}
+.v2-menu-toggle span{font-size:20px;margin-right:8px}
+.v2-menu{position:absolute;top:100%;left:0;min-width:250px;padding:12px;background:#1A2F52;border:1px solid rgba(212,168,67,.4);box-shadow:0 16px 38px #07101f88}
+.v2-menu[hidden]{display:none}
+.v2-menu a{display:block;padding:13px 12px;text-decoration:none;font-size:12px;letter-spacing:.08em}
+.v2-menu a:hover,.v2-menu a:focus{color:#D4A843;background:#0F1D33}
+.v2-header-wa{margin-left:auto;border:1px solid #D4A843;color:#F6EFE3;text-decoration:none;padding:12px 17px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.12em}
+.v2-wa-float{position:fixed;z-index:30;right:22px;bottom:20px;background:#D4A843;color:#0F1D33!important;text-decoration:none;padding:14px 18px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;box-shadow:0 6px 25px #0004}
+.v2-welcome{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;background:#0F1D33}
+.v2-welcome[hidden]{display:none}
+.v2-welcome-image,.v2-stage-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v2-welcome-image{object-position:center 45%}
+.v2-welcome-shade{position:absolute;inset:0;background:linear-gradient(90deg,#0F1D33c9,#0F1D3370 60%,#0F1D3330)}
+.v2-welcome-copy{position:relative;max-width:860px;padding:32px;text-align:center}
+.v2-welcome-copy h1{font-size:clamp(48px,8vw,94px)}
+.v2-asset-note,.v2-welcome-duration{color:#ddd3bf;font-size:11px;letter-spacing:.08em}
+.v2-welcome-duration{position:absolute;right:25px;bottom:20px}
+.v2-home-stage{position:relative;min-height:100svh;overflow:hidden;background:#0F1D33;display:flex;align-items:center}
+.v2-stage-image{position:absolute;inset:0;overflow:hidden}
+.v2-stage-video{object-position:center 44%}
+.v2-stage-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,29,51,.93) 0%,rgba(15,29,51,.78) 43%,rgba(15,29,51,.25) 100%),linear-gradient(0deg,rgba(15,29,51,.5),transparent 40%)}
+.v2-stage-frame{position:relative;z-index:1;width:min(1440px,100%);margin:0 auto;padding:145px clamp(22px,7vw,100px) 72px}
+.v2-stage-copy{max-width:790px}
+.v2-eyebrow{font-size:11px;line-height:1.5;text-transform:uppercase;letter-spacing:.16em;color:#D4A843;font-weight:600;margin-bottom:18px!important}
+.v2-stage-copy h1{max-width:810px}
+.v2-stage-lead{font-size:20px;max-width:680px}
+.v2-stage-tagline{font:italic 25px/1.35 "Cormorant Garamond",Georgia,serif;color:#d7cdbb;max-width:720px}
+.v2-scene-caption{margin-top:32px;border-left:1px solid #D4A843;padding:0 0 0 20px;max-width:520px}
+.v2-scene-caption p{margin:0 0 8px}
+.v2-scene-name{font-size:11px;letter-spacing:.18em;color:#D4A843;font-weight:600}
+.v2-text-link{display:inline-block;color:#D4A843;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.05em;padding:8px 0}
+.v2-text-link:hover{text-decoration:underline}
+.v2-carousel-controls{display:flex;align-items:center;gap:10px;margin-top:22px}
+.v2-icon-button,.v2-scene-picks button{color:#F6EFE3;background:#0F1D3380;border:1px solid #F6EFE366;min-width:40px;height:40px;cursor:pointer}
+.v2-icon-button:hover,.v2-scene-picks button[aria-pressed=true]{border-color:#D4A843;color:#D4A843}
+.v2-scene-picks{display:flex;gap:5px;margin-left:10px}
+.v2-scene-picks button{min-width:42px;font:500 11px Montserrat,sans-serif}
+.v2-stage-note{margin:20px 0 0 auto;max-width:360px;text-align:right;font-size:10px;color:#ddd3bf}
+.v2-button{display:inline-flex;align-items:center;gap:14px;padding:15px 20px;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:600;border:1px solid transparent;transition:transform .2s,background .2s}
+.v2-button:hover{transform:translateY(-2px)}
+.v2-button-gold{background:#D4A843;color:#0F1D33!important}
+.v2-button-burgundy{background:#5E1626;color:#F6EFE3!important}
+.v2-section-light{background:#F6EFE3;color:#3B2318}
+.v2-section-heading{max-width:820px;margin:0 auto 46px;text-align:center}
+.v2-section-heading>p:not(.v2-eyebrow){color:#6B4A3A}
+.v2-eyebrow-light{color:#7d5a1a}
+.v2-services{padding:105px clamp(20px,6vw,86px)}
+.v2-service-grid{max-width:1320px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.v2-service-card{background:#1A2F52;display:flex;flex-direction:column;min-width:0}
+.v2-service-photo{height:260px;overflow:hidden;background:#0F1D33}
+.v2-service-photo img{width:100%;height:100%;object-fit:cover}
+.v2-service-body{padding:26px;display:flex;flex:1;flex-direction:column}
+.v2-limited{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#D4A843}
+.v2-service-body h3{color:#F6EFE3}
+.v2-service-body p:not(.v2-limited){color:#d5d0c5;font-size:14px}
+.v2-service-body .v2-text-link{margin-top:auto}
+.v2-text-link-light{color:#5E1626}
+.v2-rights-note,.v2-video-note{margin:30px auto 0;max-width:850px;text-align:center;font-size:11px;color:#817161}
+.v2-founders{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center;padding:100px clamp(24px,9vw,140px);background:#1A2F52}
+.v2-founders-copy{max-width:620px}
+.v2-founders-copy h2 em{color:#D4A843;font-weight:500}
+.v2-founders-copy>p:not(.v2-eyebrow){color:#c8c2b6}
+.v2-founders-image img{width:100%;max-height:510px;object-fit:cover}
+.v2-quote{padding:100px 24px;text-align:center}
+.v2-quote blockquote{max-width:950px;margin:20px auto 30px;font-size:clamp(34px,5.6vw,66px);color:#3B2318}
+.v2-testimonials{padding:100px clamp(20px,7vw,100px);background:#0F1D33;color:#F6EFE3}
+.v2-testimonials .v2-section-heading{max-width:740px}
+.v2-testimonials .v2-section-heading>p:not(.v2-eyebrow){color:#b9b4a8}
+.v2-video-grid{max-width:1040px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.v2-video-card{min-width:0}
+.v2-video-card video{width:100%;max-height:530px;background:#080d17;object-fit:contain}
+.v2-video-caption{margin-top:13px;font-size:12px;color:#d5d0c5}
+.v2-contact,.v2-about-contact,.v2-wedding-contact{padding:94px 24px;text-align:center;background:#0F1D33;color:#F6EFE3}
+.v2-contact h2,.v2-about-contact h2,.v2-wedding-contact h2{max-width:820px;margin:0 auto 22px}
+.v2-contact>p:not(.v2-eyebrow),.v2-wedding-contact>p:not(.v2-eyebrow){color:#c5c0b5}
+.v2-footer{padding:42px 24px 80px;text-align:center;background:#0b1526;color:#b9b4a8;font-size:12px}
+.v2-footer-logo img{width:115px;max-height:70px;object-fit:contain;margin:0 auto 14px}
+.v2-footer p{margin:8px 0}
+.v2-footer a{color:inherit}
+.v2-product-hero{min-height:740px;padding:145px clamp(22px,7vw,96px) 80px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(30px,6vw,85px);align-items:center;background:#0F1D33;color:#F6EFE3}
+.v2-product-hero-image{position:relative;min-height:480px;background:#1A2F52}
+.v2-product-hero-image img{width:100%;height:100%;min-height:480px;object-fit:cover}
+.v2-product-hero-image>span{position:absolute;left:0;right:0;bottom:0;padding:14px;background:#0F1D33d9;color:#f6efe3;font-size:10px}
+.v2-product-hero-copy{max-width:650px}
+.v2-product-deck{font:500 clamp(24px,3vw,34px)/1.25 "Cormorant Garamond",Georgia,serif;color:#d8caa7}
+.v2-private-hero .v2-product-hero-image img{object-position:center}
+.v2-wedding-hero{background:#F6EFE3;color:#3B2318}
+.v2-wedding-hero .v2-product-deck{color:#6B4A3A}
+.v2-for-who,.v2-wedding-intro{padding:84px 24px;background:#1A2F52;color:#F6EFE3}
+.v2-narrow-copy{max-width:850px;margin:auto;text-align:center}
+.v2-narrow-copy>p:last-child,.v2-wedding-intro>p:last-child{max-width:700px;margin:0 auto;color:#d5d0c5}
+.v2-wedding-intro{background:#F6EFE3;color:#3B2318}
+.v2-wedding-intro>p:last-child{color:#6B4A3A}
+.v2-price-section,.v2-wedding-options,.v2-events{padding:96px clamp(20px,6vw,86px);background:#0F1D33;color:#F6EFE3}
+.v2-price-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.v2-price-card{padding:34px;background:#1A2F52;border:1px solid #d4a84355;min-height:300px}
+.v2-price-card-featured{border-color:#D4A843}
+.v2-price-label,.v2-price-meta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#D4A843}
+.v2-price{font:500 44px/1 "Cormorant Garamond",Georgia,serif}
+.v2-price-card h3{margin:16px 0}
+.v2-includes{max-width:1000px;margin:38px auto 0;padding:32px;background:#162844}
+.v2-feature-list{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.v2-feature-list li{position:relative;padding-left:22px;font-size:14px}
+.v2-feature-list li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:50%;background:#D4A843}
+.v2-experience{padding:100px clamp(22px,8vw,110px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:6vw;background:#1A2F52;color:#F6EFE3}
+.v2-experience-copy{position:sticky;top:30px;align-self:start}
+.v2-experience-deck{font:500 27px/1.3 "Cormorant Garamond",Georgia,serif;color:#d8caa7}
+.v2-experience-price{display:flex;flex-direction:column;border-left:1px solid #D4A843;padding:12px 0 12px 18px;margin:26px 0}
+.v2-experience-price span{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.v2-experience-price strong{font:500 42px/1.2 "Cormorant Garamond",Georgia,serif;color:#D4A843}
+.v2-experience-details{padding:32px;background:#0F1D33}
+.v2-experience-details .v2-feature-list{grid-template-columns:1fr}
+.v2-practice-note{padding:92px 24px;text-align:center}
+.v2-practice-note>p:not(.v2-eyebrow){max-width:740px;margin:0 auto 22px;color:#6B4A3A}
+.v2-world-hero{min-height:720px;padding:160px clamp(22px,9vw,130px) 90px;background:linear-gradient(90deg,#0F1D33eb,#0F1D3377),url("/foto/timba-en-el-ring.jpg") center/cover no-repeat;display:flex;align-items:center}
+.v2-world-copy{max-width:760px}
+.v2-world-copy .v2-product-deck{color:#d8caa7}
+.v2-world-ritual{padding:90px 24px;text-align:center}
+.v2-world-ritual>p{max-width:750px;margin:0 auto 18px}
+.v2-world-ritual .v2-limited{margin-top:30px;color:#805f21}
+.v2-event-grid{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.v2-event-card{padding:32px;background:#1A2F52;border:1px solid #d4a84355}
+.v2-event-number,.v2-wedding-number{font-size:11px;letter-spacing:.16em;color:#D4A843}
+.v2-event-meta{font-size:12px;color:#d4a843}
+.v2-wedding-options{background:#F6EFE3;color:#3B2318}
+.v2-wedding-options .v2-section-heading>p:not(.v2-eyebrow){color:#6B4A3A}
+.v2-wedding-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;max-width:1320px;margin:auto;align-items:stretch}
+.v2-wedding-card{padding:27px 24px;background:#fffaf2;border-top:2px solid #5E1626;box-shadow:0 8px 24px #3b23180c}
+.v2-wedding-card-featured{border-color:#D4A843;transform:translateY(-8px)}
+.v2-wedding-kicker{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#6B4A3A}
+.v2-wedding-price{font:500 32px/1 "Cormorant Garamond",Georgia,serif;color:#5E1626}
+.v2-includes-label{font-size:12px;font-weight:600;margin-top:25px}
+.v2-feature-list-light{grid-template-columns:1fr}
+.v2-feature-list-light li{font-size:12px}
+.v2-feature-list-light li::before{background:#5E1626}
+.v2-wedding-contact{background:#5E1626}
+.v2-wedding-contact .v2-eyebrow{color:#edcf82}
+.v2-about-hero{padding:150px clamp(22px,7vw,94px) 90px;min-height:720px;background:#F6EFE3;color:#3B2318;display:grid;grid-template-columns:.85fr 1.15fr;gap:7vw;align-items:center}
+.v2-about-portrait img{width:100%;max-height:570px;object-fit:cover}
+.v2-about-intro{max-width:720px}
+.v2-about-intro>p:not(.v2-eyebrow){color:#6B4A3A}
+.v2-about-facts{background:#0F1D33;color:#F6EFE3;padding:88px clamp(20px,7vw,100px)}
+.v2-facts-grid{max-width:1100px;margin:0 auto 36px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
+.v2-facts-grid article{padding:22px 14px;border-top:1px solid #D4A84388}
+.v2-facts-grid strong{font:500 clamp(31px,4vw,45px) "Cormorant Garamond",Georgia,serif;color:#D4A843}
+.v2-facts-grid p{margin:8px auto 0;max-width:250px;font-size:12px;color:#b9b4a8}
+.v2-about-record{max-width:850px;margin:auto;color:#b9b4a8;font-size:13px;text-align:center}
+.v2-personal{padding:100px clamp(22px,9vw,130px);display:grid;grid-template-columns:1.05fr .95fr;gap:7vw;align-items:center;background:#F6EFE3;color:#3B2318}
+.v2-personal-copy{max-width:650px}
+.v2-personal-copy>p:not(.v2-eyebrow){font-size:14px;line-height:1.9;color:#6B4A3A}
+.v2-personal-image img{width:100%;max-height:600px;object-fit:cover}
+@media(max-width:860px){
+ .v2-header{padding:18px 20px}.v2-header-inner{gap:18px}.v2-logo img{width:105px}.v2-header-wa{padding:11px 12px}
+ .v2-home-stage{min-height:92svh}.v2-stage-frame{padding:128px 24px 52px}.v2-stage-copy{max-width:680px}
+ .v2-stage-copy h1{font-size:clamp(42px,8vw,62px)}.v2-stage-lead{font-size:18px}.v2-stage-tagline{font-size:22px}
+ .v2-stage-shade{background:linear-gradient(0deg,rgba(15,29,51,.94) 3%,rgba(15,29,51,.72) 58%,rgba(15,29,51,.2) 100%)}
+ .v2-service-grid{grid-template-columns:1fr;max-width:620px}.v2-service-photo{height:300px}
+ .v2-founders,.v2-experience,.v2-personal{grid-template-columns:1fr;gap:35px}
+ .v2-founders-image{max-width:600px}.v2-experience-copy{position:static}
+ .v2-product-hero{min-height:0;padding:130px 22px 58px;grid-template-columns:1fr;gap:28px}
+ .v2-product-hero-image,.v2-product-hero-image img{min-height:0;aspect-ratio:4/3;max-height:490px}
+ .v2-product-hero h1,.v2-about-hero h1{font-size:clamp(43px,9vw,58px)}
+ .v2-wedding-grid{grid-template-columns:1fr;max-width:620px}.v2-wedding-card-featured{transform:none}
+ .v2-world-hero{min-height:78svh;padding:130px 24px 60px}.v2-event-grid{grid-template-columns:1fr;max-width:620px}
+ .v2-about-hero{min-height:0;padding:130px 22px 65px;grid-template-columns:1fr;gap:28px}
+ .v2-about-portrait{max-width:520px}.v2-facts-grid{gap:10px}
+ .v2-facts-grid article{padding:18px 8px}.v2-facts-grid p{font-size:11px}
+}
+@media(max-width:560px){
+ body.v2-page{font-size:15px}.v2-logo img{width:88px}.v2-header-inner{gap:12px}
+ .v2-menu-toggle{font-size:10px;letter-spacing:.08em}.v2-header-wa{font-size:9px;padding:10px 8px}
+ .v2-home-stage{min-height:94svh}.v2-stage-frame{padding:120px 20px 48px}
+ .v2-stage-copy h1{font-size:clamp(38px,10vw,50px)}.v2-stage-lead{font-size:16px}
+ .v2-stage-tagline{font-size:20px}.v2-stage-note{font-size:9px}
+ .v2-carousel-controls{gap:6px}.v2-icon-button{min-width:38px;height:38px}.v2-scene-picks{margin-left:3px;gap:3px}
+ .v2-scene-picks button{min-width:34px;height:38px;font-size:10px}
+ .v2-services,.v2-testimonials,.v2-price-section,.v2-wedding-options,.v2-events{padding:70px 20px}
+ .v2-service-photo{height:230px}.v2-service-body{padding:23px}
+ .v2-video-grid,.v2-price-grid{grid-template-columns:1fr}.v2-video-card video{max-height:400px}
+ .v2-facts-grid{grid-template-columns:1fr}.v2-facts-grid article{padding:15px 0}
+ .v2-feature-list{grid-template-columns:1fr}.v2-experience-details{padding:22px}
+ .v2-contact,.v2-about-contact,.v2-wedding-contact{padding:76px 22px}
+ .v2-welcome-copy{padding:24px}.v2-welcome-copy h1{font-size:clamp(44px,12vw,62px)}
+ .v2-quote{padding:75px 22px}.v2-quote blockquote{font-size:35px}
+ .v2-wa-float{right:12px;bottom:12px;padding:12px 13px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .v2-page *, .v2-page *::before,.v2-page *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}

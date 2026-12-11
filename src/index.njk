@@ -1,203 +1,59 @@
 ---
-layout: base.njk
-title: "Lezioni private di salsa e bachata a Bari e primo ballo di nozze · Mar La Criolla"
-description: "Lezioni private di salsa cubana e bachata a Bari con Mar La Criolla, bicampionessa internazionale di Timba. Primo ballo di nozze: una coreografia pensata per voi."
-schema: {"@context":"https://schema.org","@type":"Service","name":"Lezioni private di salsa e bachata","provider":{"@type":"Person","name":"Mar La Criolla"},"areaServed":{"@type":"City","name":"Bari"},"offers":{"@type":"Offer","name":"Lezione di prova 60 min","price":"30","priceCurrency":"EUR"}}
+layout: brand-base.njk
+colorMode: dark
+title: "Mar La Criolla · Ritmo, radici, presenza"
+description: "Un accompagnamento personalizzato con autentico ritmo latino: salsa, bachata e merengue, dai primi passi al primo ballo di nozze."
 ---
-{% from "icons.njk" import icon %}
-<section class="home-hero">
-  <div class="hh-photo" aria-hidden="true"><video class="hh-video" muted loop playsinline preload="none" data-d-mp4="/assets/video/mar-hero-h.mp4" data-d-webm="/assets/video/mar-hero-h.webm" data-d-poster="/assets/video/mar-hero-h-poster.jpg" data-m-mp4="/assets/video/mar-hero.mp4" data-m-webm="/assets/video/mar-hero.webm" data-m-poster="/assets/video/mar-hero-poster.jpg"></video></div>
-  <div class="wrap">
-    <div class="hh-text">
-      <h1>Più sicurezza in pista.<br class="dbr"> Un primo ballo che racconta<br class="dbr"> <span class="hh-u">la vostra storia.</span></h1>
-      <p class="hh-sub">Lezioni private a Bari, pensate per te. Il vostro primo ballo, creato insieme.</p>
-      <ul class="hh-facts" aria-label="Perché Mar"><li>Bicampionessa internazionale di Timba</li><li>Oltre 550 allievi</li><li>+11 anni di esperienza</li></ul>
-    </div>
+<section class="v2-welcome" id="v2Welcome" aria-labelledby="v2WelcomeTitle" hidden>
+  <img class="v2-welcome-image" src="/foto/foto-portada.jpg" alt="Cajón Mar La Criolla, scarpe da danza e bouquet al tramonto sul mare" fetchpriority="high">
+  <div class="v2-welcome-shade"></div>
+  <div class="v2-welcome-copy">
+    <p class="v2-eyebrow">Mar La Criolla · Bari</p>
+    <h1 id="v2WelcomeTitle">La porta è aperta.<br>Quale storia vuoi ballare?</h1>
+    <button class="v2-button v2-button-gold" id="v2WelcomeSkip" type="button">Entra subito <span aria-hidden="true">→</span></button>
   </div>
+  <span class="v2-welcome-duration" aria-hidden="true">8 secondi</span>
 </section>
-
-<section class="home-doors" aria-label="Scegli il tuo percorso">
-  <div class="wrap">
-    <div class="hdoors">
-      <a class="hdoor hdoor-green" href="/#prezzi">
-        <div class="hdoor-img"><img class="only-d" src="/foto/card-lezioni-d.jpg" alt="Coppia che balla in sala" sizes="25vw"><img class="only-m" src="/foto/card-lezioni.jpg" alt="" sizes="55vw"></div>
-        <div class="hdoor-text"><h2>Il tuo percorso di danza</h2><p>Salsa, bachata e merengue con un piano personalizzato e un ritmo costruito intorno a&nbsp;te.</p><span class="btn">Scopri il tuo percorso</span></div>
-      </a>
-      <a class="hdoor hdoor-navy" href="/primo-ballo-di-nozze/">
-        <div class="hdoor-img"><img class="only-d" src="/foto/card-primo-ballo-d.jpg" alt="Sposi che ballano il primo ballo" sizes="25vw"><img class="only-m" src="/foto/card-primo-ballo.jpg" alt="" sizes="55vw"></div>
-        <div class="hdoor-text"><h2>Primo ballo di nozze</h2><p>Una coreografia pensata per&nbsp;voi.</p><span class="btn">Scopri il percorso</span></div>
-      </a>
-    </div>
-    <p class="org-link"><a href="/per-organizzatori/">Sei un organizzatore? Scopri workshop, show e collaborazioni <span aria-hidden="true">›</span></a></p>
+<section class="v2-home-stage" aria-labelledby="v2HomeTitle">
+  <div class="v2-stage-image" aria-hidden="true">
+    <video class="v2-stage-video" id="v2StageVideo" muted autoplay loop playsinline preload="metadata" poster="/assets/img/home-video-poster.jpg"><source src="/assets/video/home-landscape.mp4" type="video/mp4"></video>
+    <div class="v2-stage-shade"></div>
   </div>
-</section>
-
-<section class="home-eventi" id="eventi">
-  <div class="wrap">
-    <h2 class="he-title">I prossimi viaggi di danza</h2>
-    <div class="he-grid">
-      <article class="he-card">
-        <h3>Timbeando y Mambo Festival</h3>
-        <p class="he-meta">Santa Susanna, Spagna · 5–7 marzo 2027</p>
-        <p class="he-pass">20 pass disponibili</p>
-      </article>
-      <article class="he-card">
-        <h3>Mi Habana Baila Festival</h3>
-        <p class="he-meta">Portorož, Slovenia · 9–11 aprile 2027</p>
-        <p class="he-hotel">Grand Hotel Bernardin ★★★★★</p>
-        <p class="he-pass">20 pass disponibili</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="chi-sono">
-  <div class="wrap"><h2 class="chi-title">Chi sono</h2></div>
-  <div class="wrap oltre">
-    <div class="pic"><img src="/foto/mar-la-criolla-timba-criolla.jpg" alt="Mar La Criolla con la maglia Timba Criolla" sizes="(max-width: 860px) 100vw, 45vw"></div>
-    <div>
-      <p class="sub chi-lead"><b>La danza è un viaggio: nelle proprie radici, nella propria espressione, verso nuove piste.</b></p>
-      <p class="sub" style="margin-top:12px">Sono Marjorie Ricse, conosciuta come Mar La Criolla: ballerina, insegnante e coreografa, bicampionessa internazionale di Timba. Le mie radici peruviane e la cultura cubana hanno dato forma alla mia identità. Da qui nasce anche Timba Criolla, il progetto con cui promuovo il folklore peruviano attraverso il dialogo con la musica cubana.</p>
-      <p class="sub" style="margin-top:12px">Con oltre 11 anni di esperienza nel mondo della danza e più di 550 allievi accompagnati, creo esperienze personali e curate: percorsi per imparare al tuo ritmo, primi balli che raccontano la vostra storia e congressi scelti con passione.</p>
-    </div>
-  </div>
-  <div class="wrap facts">
-    <div class="f-stats">
-      <div><b>2014</b><span>balla il folklore peruviano</span></div>
-      <div><b>2015</b><span>salsa e bachata</span></div>
-      <div><b>550+</b><span>allievi formati</span></div>
-      <div><b>4</b><span>paesi: Spagna, Perù, Germania e Italia</span></div>
-    </div>
-    <div class="f-win">
-    <ul class="f-awards">
-      <li><i aria-hidden="true">1°</i><div><b>Bicampionessa internazionale di Timba</b><span>1° posto come solista, Timba 1vs1 al Timbeando Festival 2020 e 2024</span></div></li>
-      <li><i aria-hidden="true">1°</i><div><b>Riconoscimento internazionale</b><span>1° posto alla competizione internazionale online Ven Baila Cuba 2020</span></div></li>
-      <li><i aria-hidden="true">1°</i><div><b>Radici e tradizione</b><span>1° posto in competizioni di folklore peruviano (gruppo, festejo e marinera singolo)</span></div></li>
-    </ul>
-    </div>
-  </div>
-  <div class="wrap gallery">
-    <h3 class="g-title">In sala e in pista</h3>
-    <div class="g-grid">
-      <figure class="g-wide"><img src="/foto/lezione-in-sala.jpg" alt="Mar La Criolla durante una lezione in sala"><figcaption>In sala</figcaption></figure>
-      <figure><img src="/foto/mar-ballerina.jpg" alt="Mar La Criolla mentre balla"><figcaption>Mar La Criolla</figcaption></figure>
-      <figure><img src="/foto/flashmob-montjuic.jpg" alt="Mar La Criolla guida un flashmob a Montjuïc"><figcaption>Flashmob a Montjuïc, Barcellona</figcaption></figure>
-      <figure class="g-wide"><img src="/foto/lezione-mulata-bari.jpg" alt="Lezione di gruppo con Mar La Criolla al Mulata, Bari"><figcaption>Mulata Latin Social Club, Bari</figcaption></figure>
-      <figure><img src="/foto/timba-en-el-ring.jpg" alt="Mar La Criolla in gara a Timba en el Ring"><figcaption>Timba en el Ring</figcaption></figure>
-      <figure><img src="/foto/el-timbon.jpg" alt="Mar La Criolla balla a El Timbón"><figcaption>El Timbón</figcaption></figure>
-    </div>
-    <p class="credit-ph">Foto: Pablo Rios Photo, Story Films (@storyfilmsmc) e archivio di Mar.</p>
-  </div>
-</section>
-
-<section id="prezzi">
-  <div class="wrap">
-    <div class="price-head">
-      <div><h2>Prezzi chiari, senza sorprese</h2><div class="styles-row">{% for st in stili %}<span title="{{ st.desc }}">{{ st.nome }}</span>{% endfor %}</div><p class="sub">Lezioni private di salsa cubana, bachata e merengue, in presenza a Bari e con un piano personalizzato.</p></div>
-    </div>
-    {% set k = "presenza" %}
-    {% set fd = site.founders %}
-    <div class="founders">
-      <div class="fd-text">
-        <h3>Offerta di lancio per i fondatori</h3>
-        <p class="sub">Per celebrare il lancio ufficiale delle lezioni private in presenza e online, le prime {{ fd.total }} persone avranno condizioni esclusive e manterranno questo prezzo per sempre.</p>
-        <ul class="fd-list">
-          <li><b>Prezzo protetto per tutto il tuo percorso di formazione.</b> Non pagherai mai i futuri aumenti di prezzo.</li>
-          <li>Valutazione iniziale personalizzata.</li>
-          <li>Revisione dei video di pratica.</li>
-          <li>Offerte speciali per congressi e festival di timba.</li>
-          <li>Posti limitati a {{ fd.total }} allievi fondatori.</li>
-        </ul>
+  <div class="v2-stage-frame">
+    <div class="v2-stage-copy">
+      <p class="v2-eyebrow">Una casa di danza, tra radici peruviane e cultura cubana</p>
+      <h1 id="v2HomeTitle">Un accompagnamento personalizzato, con autentico ritmo latino: salsa, bachata e merengue.</h1>
+      <p class="v2-stage-lead">Dai tuoi primi passi in pista al vostro primo ballo di nozze.</p>
+      <p class="v2-stage-tagline">Una canzone dura tre minuti. L’emozione di ballarla senza paura dura tutta la vita.</p>
+      <div class="v2-scene-caption" aria-live="polite" aria-atomic="true">
+        <p class="v2-scene-name" id="v2SceneName">CRIOLLA PRIVATE</p>
+        <p id="v2SceneText">Un obiettivo di danza, un incontro preparato intorno a te.</p>
+        <a class="v2-text-link" id="v2SceneLink" href="/lezioni-private-bari/">Scopri The Focus Session <span aria-hidden="true">→</span></a>
       </div>
-      <div class="fd-card">
-        <p class="fd-count"><b>{{ fd.available }}</b> / {{ fd.total }}</p>
-        <p class="fd-label">posti da fondatore disponibili</p>
-        <div class="fd-bar" role="progressbar" aria-valuemin="0" aria-valuemax="{{ fd.total }}" aria-valuenow="{{ fd.total - fd.available }}" aria-label="Posti occupati"><span style="width:{{ ((fd.total - fd.available) / fd.total * 100) | round }}%"></span></div>
-        <p class="fd-note">Quando la lista sarà completa, le condizioni da fondatore si chiudono definitivamente.</p>
-        <a class="btn" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Voglio il mio posto da fondatore per le lezioni private.' | waText }}" target="_blank" rel="noopener">Voglio il mio posto da fondatore</a>
-      </div>
-    </div>
-    <div class="plist">{% for v in prezzi[k].voci %}<div class="pitem{% if v.top %} top{% endif %}"><div><b>{{ v.nome }}</b><small>{{ v.desc }}</small></div><div class="eur">{{ v.prezzo }} €</div></div>{% endfor %}</div>
-    <details class="include">
-      <summary>Cosa include ogni lezione</summary>
-      <ul class="checks">{% for i in prezzi[k].include %}<li>{{ i }}</li>{% endfor %}</ul>
-    </details>
-    <div class="cta" style="justify-content:space-between;align-items:center"><p style="font-weight:600">Nessun costo nascosto. Nessuna sorpresa. Trasparenza totale.</p><a class="btn" href="#prenota">Prenota la tua lezione</a></div>
-  </div>
-</section>
-
-<section class="dark-sec vinyl-sec" id="metodo">
-  <div class="wrap vinyl-wrap">
-    <div class="turntable" aria-hidden="true">
-      <div class="vdisc" id="vdisc">
-        <div class="vlabel"><div class="vlin"><small>LATO A · 33⅓</small><b>Mar La Criolla</b><span class="vhole"></span><small>LEZIONI PRIVATE · BARI</small></div></div>
-      </div>
-      <svg class="varm" viewBox="0 0 100 200"><circle cx="78" cy="16" r="13" fill="#2E2540" stroke="#ABA2B8" stroke-width="2"/><path d="M78 16 L70 150 L46 178" fill="none" stroke="#D8D1E2" stroke-width="5" stroke-linecap="round"/><rect x="32" y="170" width="22" height="14" rx="3" fill="#FFB627" transform="rotate(35 43 177)"/></svg>
-    </div>
-    <div>
-      <p class="kick">Lato A · il metodo</p>
-      <h2>Il percorso completo in 5 tracce</h2>
-      <p class="sub">Un percorso chiaro e in ordine. Dal primo passo alla sfida finale, senza salti né improvvisazioni.</p>
-      <ol class="tracks">
-        <li><span>A1</span><div><b>Scegli lo stile</b><small>Salsa o bachata, a Bari.</small></div><time>0:45</time></li>
-        <li><span>A2</span><div><b>Definiamo gli obiettivi</b><small>Disegniamo il tuo piano personalizzato.</small></div><time>1:30</time></li>
-        <li><span>A3</span><div><b>Scegli l'orario</b><small>Troviamo il momento migliore per te.</small></div><time>2:15</time></li>
-        <li><span>A4</span><div><b>Inizi le lezioni</b><small>Impari con accompagnamento e feedback.</small></div><time>3:00</time></li>
-        <li><span>A5</span><div><b>Evolvi</b><small>Un progresso misurabile e sostenibile.</small></div><time>3:45</time></li>
-      </ol>
-      <div class="cta"><a class="btn mango" href="#prenota">Inizia ora</a></div>
-    </div>
-  </div>
-</section>
-
-<section id="prenota">
-  <div class="wrap">
-    <h2>Prenota la tua lezione</h2>
-    <p class="sub">Scegli stile, lezione, giorno e ora. La richiesta arriva a Mar su WhatsApp e ti conferma in breve.</p>
-  </div>
-    <div class="booker" id="booker">
-      <div class="bk-steps">
-        <div class="bstep"><h3><i>1</i>Cosa vuoi ballare? <small class="bk-multi">Puoi sceglierne più di uno</small></h3>
-          <div class="chips3" id="bkStyle">{% for s in ["Salsa cubana","Bachata","Merengue"] %}<button type="button" class="opt" data-v="{{ s }}" aria-pressed="false">{{ s }}</button>{% endfor %}</div>
+      <div class="v2-carousel-controls" role="group" aria-label="Controlli delle scene">
+        <button class="v2-icon-button" type="button" id="v2ScenePrev" aria-label="Scena precedente">←</button>
+        <button class="v2-icon-button" type="button" id="v2ScenePause" aria-label="Metti in pausa le scene" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+        <button class="v2-icon-button" type="button" id="v2SceneNext" aria-label="Scena successiva">→</button>
+        <div class="v2-scene-picks" role="group" aria-label="Scegli una scena">
+          <button type="button" data-stage-select="0" aria-label="Mostra Criolla Private" aria-pressed="true">01</button>
+          <button type="button" data-stage-select="1" aria-label="Mostra Criolla Wedding" aria-pressed="false">02</button>
+          <button type="button" data-stage-select="2" aria-label="Mostra Criolla World" aria-pressed="false">03</button>
         </div>
-        <div class="bstep"><h3><i>2</i>Che lezione?</h3>
-          <div class="grid-opts" id="bkServ">
-            <button type="button" class="opt" data-k="prova" data-v="Lezione di prova · 60 min · 30 €" aria-pressed="false"><b>Lezione di prova</b><small>60 min · 30 €</small></button>
-            <button type="button" class="opt" data-k="90" data-v="Lezione privata · 90 min · 75 €" aria-pressed="false"><b>Lezione privata</b><small>90 min · 75 €</small></button>
-            <button type="button" class="opt" data-k="coppia" data-v="Lezione di coppia · 60 min · 70 €" aria-pressed="false"><b>Lezione di coppia</b><small>60 min · 70 €</small></button>
-            <button type="button" class="opt" data-k="pack" data-v="Pacchetto 4 lezioni · 200 €" aria-pressed="false"><b>Pacchetto 4 lezioni</b><small>4 × 60 min · 200 €</small></button>
-          </div>
-        </div>
-        <div class="bstep"><h3><i>3</i>Che giorno?</h3><div class="days" id="bkDays"></div></div>
-        <div class="bstep"><h3><i>4</i>A che ora?</h3><div class="hours" id="bkHours"></div></div>
       </div>
-      <aside class="bk-side">
-        <h3>La tua richiesta</h3>
-        <dl class="recap">
-          <div><dt>Stile</dt><dd id="rcStyle">—</dd></div>
-          <div><dt>Lezione</dt><dd id="rcServ">—</dd></div>
-          <div><dt>Giorno</dt><dd id="rcDay">—</dd></div>
-          <div><dt>Ora</dt><dd id="rcHour">—</dd></div>
-        </dl>
-        <label class="field"><span class="lb">Nome</span><input id="bkName" autocomplete="given-name" placeholder="Il tuo nome"></label>
-        <label class="field"><span class="lb">Note <i>(facoltativo)</i></span><input id="bkNote" placeholder="Livello, obiettivo…"></label>
-        <p class="bk-hint" id="bkSum">Scegli stile, lezione, giorno e ora.</p>
-        <a class="btn wa-send" id="bkSend" href="#">{{ icon("wa") | safe }}<span>Invia su WhatsApp</span></a>
-        <small class="bk-note">Si apre WhatsApp con il messaggio già scritto: premi Invia e Mar ti conferma.</small>
-      </aside>
-      <p class="demo-note bk-demo">Bozza: gli orari liberi sono di esempio. Nella versione finale arrivano dal calendario di Mar.</p>
     </div>
-</section>
-
-
-<section class="final">
-  <div class="wrap">
-    <h2>Inizia oggi la tua evoluzione nel ballo.</h2>
-    <p class="sub">Raccontami i tuoi obiettivi e ti aiuto a trovare l'opzione migliore per te.</p>
-    <div class="cta"><a class="btn mango" href="#prenota">Prenota ora</a></div>
-    <div class="wa-talk">
-      <p><b>Hai un dubbio?</b> Scrivimi su WhatsApp: in 5 minuti capiamo quale lezione fa per te. È gratis e senza impegno.</p>
-      <a class="btn wa-send" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Ho un dubbio sulle lezioni, parliamone.' | waText }}" target="_blank" rel="noopener">{{ icon("wa") | safe }}<span>Parliamone gratis</span></a>
-    </div>
+    <p class="v2-stage-note" id="v2StageNote">Video ufficiale di una lezione collettiva: manca uno scatto di Criolla Private 1:1.</p>
   </div>
 </section>
+<section class="v2-services v2-section-light" aria-labelledby="v2ServicesTitle">
+  <div class="v2-section-heading"><p class="v2-eyebrow v2-eyebrow-light">Tre modi di vivere la danza</p><h2 id="v2ServicesTitle">Da dove vuoi cominciare?</h2></div>
+  <div class="v2-service-grid">
+    <article class="v2-service-card"><div class="v2-service-photo"><img src="/foto/lezione-in-sala.jpg" alt="Una lezione di danza in sala, con Mar La Criolla" loading="lazy"></div><div class="v2-service-body"><p class="v2-limited">Edizione limitata · prossimamente</p><h3>CRIOLLA PRIVATE</h3><p>Posti molto limitati per lavorare insieme in modo esclusivo. Le socie fondatrici avranno accesso prioritario.</p><a class="v2-text-link v2-text-link-light" href="#founders">Prenota l’accesso anticipato →</a></div></article>
+    <article class="v2-service-card"><div class="v2-service-photo"><img src="/foto/coppia-matrimonio-prototipo.jpg" alt="Illustrazione generata di una coppia che prova il primo ballo" loading="lazy"></div><div class="v2-service-body"><p class="v2-limited">Edizione limitata · prossimamente</p><h3>CRIOLLA WEDDING</h3><p>3 posti. Le socie fondatrici saranno le prime a ricevere tutte le informazioni.</p><a class="v2-text-link v2-text-link-light" href="#founders">Prenota l’accesso anticipato →</a></div></article>
+    <article class="v2-service-card"><div class="v2-service-photo"><img src="/foto/timba-en-el-ring.jpg" alt="Mar La Criolla balla al Timbeando Festival" loading="lazy"></div><div class="v2-service-body"><p class="v2-limited">Edizione limitata · prossimamente</p><h3>CRIOLLA WORLD</h3><p>Un’esperienza da vivere insieme, con 15 posti limitati. Le socie fondatrici riceveranno le informazioni prima di tutte le altre.</p><a class="v2-text-link v2-text-link-light" href="#founders">Prenota l’accesso anticipato →</a></div></article>
+  </div>
+  <p class="v2-rights-note">L’immagine di Criolla Wedding è un’illustrazione generata e non raffigura una coppia reale.</p>
+</section>
+<section class="v2-founders" id="founders" aria-labelledby="v2FoundersTitle"><div class="v2-founders-copy"><p class="v2-eyebrow">Un primo passo, insieme</p><h2 id="v2FoundersTitle">Socie fondatrici<br><em>Accesso anticipato</em></h2><p>Scrivi a Mar per ricevere prima le informazioni sulle tre esperienze. Nessun prezzo, conto alla rovescia o disponibilità inventata.</p><a class="v2-button v2-button-gold" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei ricevere informazioni in anteprima su Criolla Private, Criolla Wedding e Criolla World.' | waText }}" target="_blank" rel="noopener">Chiedi l’accesso anticipato ↗</a></div><div class="v2-founders-image"><img src="/foto/mar-la-criolla-timba-criolla.jpg" alt="Ritratto di Mar La Criolla" loading="lazy"></div></section>
+<section class="v2-quote v2-section-light" aria-label="La filosofia di Mar La Criolla"><p class="v2-eyebrow v2-eyebrow-light">Il ballo, dal sentire</p><blockquote>«Una canzone dura tre minuti. L’emozione di ballarla senza paura dura tutta la vita.»</blockquote><a class="v2-text-link v2-text-link-light" href="/chi-sono/">Chi è Mar La Criolla →</a></section>
+<section class="v2-testimonials" id="testimonianze" aria-labelledby="v2TestimonialsTitle"><div class="v2-section-heading"><p class="v2-eyebrow">Voci dalla pista</p><h2 id="v2TestimonialsTitle">Due racconti, in prima persona</h2><p>I video testimonianza forniti da Mar.</p></div><div class="v2-video-grid"><article class="v2-video-card"><video controls playsinline preload="none" aria-label="Video testimonianza di Giorgia"><source src="/assets/video/feedback-giorgia.mp4" type="video/mp4">Il tuo browser non supporta la riproduzione video.</video><p class="v2-video-caption">Testimonianza · Giorgia</p></article><article class="v2-video-card"><video controls playsinline preload="none" aria-label="Video testimonianza dell’intensivo"><source src="/assets/video/feedback-intensivo.mp4" type="video/mp4">Il tuo browser non supporta la riproduzione video.</video><p class="v2-video-caption">Testimonianza · intensivo</p></article></div><p class="v2-video-note">I file ricevuti non includono sottotitoli.</p></section>
+<section class="v2-contact" aria-labelledby="v2ContactTitle"><p class="v2-eyebrow">Una conversazione, senza pressioni</p><h2 id="v2ContactTitle">Raccontami cosa vorresti ballare.</h2><p>Scrivimi su WhatsApp. Leggo e rispondo personalmente.</p><a class="v2-button v2-button-gold" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei raccontarti cosa mi piacerebbe ballare.' | waText }}" target="_blank" rel="noopener">Parla con Mar ↗</a></section>

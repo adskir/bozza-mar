@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F1D33">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="v2-page v2-{{ colorMode }}">
+  <a class="v2-skip" href="#contenuto">Vai al contenuto</a>
+  <header class="v2-header">
+    <div class="v2-header-inner">
+      <a class="v2-logo" href="/" aria-label="Mar La Criolla — pagina iniziale"><img eleventy:ignore src="/assets/img/mar-la-criolla-{{ 'dark' if colorMode == 'dark' else 'light' }}.svg" alt="Mar La Criolla"></a>
+      <div class="v2-menu-wrap">
+        <button id="v2MenuToggle" class="v2-menu-toggle" type="button" aria-expanded="false" aria-controls="v2Menu"><span aria-hidden="true">☰</span> Menu</button>
+        <nav class="v2-menu" id="v2Menu" aria-label="Menu principale" hidden>
+          <a href="/lezioni-private-bari/">CRIOLLA PRIVATE</a>
+          <a href="/primo-ballo-di-nozze/">CRIOLLA WEDDING</a>
+          <a href="/congressi-e-festival/">CRIOLLA WORLD</a>
+          <a href="/chi-sono/">CHI SONO</a>
+        </nav>
+      </div>
+      <a class="v2-header-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni.' | waText }}" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="contenuto">{{ content | safe }}</main>
+  <footer class="v2-footer">
+    <a class="v2-footer-logo" href="/"><img eleventy:ignore src="/assets/img/mar-la-criolla-{{ 'dark' if colorMode == 'dark' else 'light' }}.svg" alt="Mar La Criolla"></a>
+    <p>Radici peruviane, cultura cubana, ritmo condiviso.</p>
+    <p>© {{ '' | year }} Mar La Criolla · <a href="/privacy/">Privacy e cookie</a></p>
+  </footer>
+  <a class="v2-wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni sulle tue esperienze di danza.' | waText }}" target="_blank" rel="noopener" aria-label="Scrivi a Mar su WhatsApp">WhatsApp <span aria-hidden="true">↗</span></a>
+  <script src="/assets/mar-prototype.js" defer></script>
+</body>
+</html>
