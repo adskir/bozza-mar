@@ -1381,3 +1381,6 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
   .cg-card-body{padding:18px 18px 20px}
   .cg-ev{padding:22px 20px;border-radius:12px}
 }
+
+/* 11.12.2026 richiesta di Mar: logo ufficiale nell’apertura */
+.v2-welcome-logo{display:block;width:clamp(160px,24vw,240px);height:auto;margin:0 auto 26px}
