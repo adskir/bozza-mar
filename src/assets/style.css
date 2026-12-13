@@ -1460,3 +1460,7 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-hero-cta{margin-top:30px;padding:18px 26px;font-size:12px}
 .v2-contact-form{scroll-margin-top:70px}
 @media(max-width:560px){.v2-hero-cta{display:flex;justify-content:center;width:100%;box-sizing:border-box}}
+
+/* 13.12 richiesta di Kirill: riga sopra il titolo della home */
+.v2-kicker{display:inline-flex;align-items:center;gap:14px;margin-bottom:22px!important}
+.v2-kicker::before,.v2-kicker::after{content:"";width:34px;height:1px;background:#D4A843}
