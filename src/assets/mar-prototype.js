@@ -153,9 +153,14 @@
     setTimeout(() => reveal.forEach(el => el.classList.add("is-in")), 6000);
   }
   // Su telefono il bottone WhatsApp fisso non copre il bottone principale del primo schermo
-  const heroCta = $(".v2-hero-cta");
-  if (heroCta && "IntersectionObserver" in window) {
-    new IntersectionObserver(([en]) => document.documentElement.classList.toggle("v2-hide-wa", en.isIntersecting), {threshold: 0}).observe(heroCta);
+  const waSensitiveSections = $$(".v2-hero-cta, .v2-wedding-hero, .v2-wedding-action");
+  if (waSensitiveSections.length && "IntersectionObserver" in window) {
+    const visibleSections = new Set();
+    const waObserver = new IntersectionObserver(entries => {
+      entries.forEach(en => en.isIntersecting ? visibleSections.add(en.target) : visibleSections.delete(en.target));
+      document.documentElement.classList.toggle("v2-hide-wa", visibleSections.size > 0);
+    }, {threshold: 0});
+    waSensitiveSections.forEach(section => waObserver.observe(section));
   }
   const booking = $("#v2PrivateBooking");
   if (booking) {
@@ -187,5 +192,31 @@
     };
     booking.addEventListener("change", updateBooking);
     updateBooking();
+  }
+  const weddingEnquiry = $("#v2WeddingEnquiry");
+  if (weddingEnquiry) {
+    const date = $("#v2WeddingDate", weddingEnquiry);
+    const summary = $("#v2WeddingSummary", weddingEnquiry);
+    const whatsappLink = $("#v2WeddingWhatsapp", weddingEnquiry);
+    const answer = name => weddingEnquiry.querySelector(`input[name="${name}"]:checked`)?.value;
+    const updateWeddingEnquiry = () => {
+      const dateValue = date?.value
+        ? new Date(`${date.value}T12:00:00`).toLocaleDateString("it-IT", {day:"numeric", month:"long", year:"numeric"})
+        : "da definire";
+      const song = answer("canzone") || "da definire";
+      const path = answer("percorso") || "da scegliere";
+      if (summary) summary.textContent = `${dateValue} · Canzone: ${song} · Percorso: ${path}`;
+      if (!whatsappLink) return;
+      const message = [
+        "Ciao Mar! Vorremmo raccontarti la nostra idea per il primo ballo di nozze.",
+        `Data del matrimonio: ${dateValue}.`,
+        `Canzone: ${song}.`,
+        `Percorso che ci interessa: ${path}.`,
+        "Vorremmo parlarne con te e capire insieme i prossimi passi."
+      ].join("\n");
+      whatsappLink.href = `https://wa.me/${weddingEnquiry.dataset.whatsapp}?text=${encodeURIComponent(message)}`;
+    };
+    weddingEnquiry.addEventListener("change", updateWeddingEnquiry);
+    updateWeddingEnquiry();
   }
 })();
