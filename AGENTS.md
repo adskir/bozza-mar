@@ -8,7 +8,7 @@ Lee este archivo entero antes de cada tarea. Si una petición choca con estas re
 - Si no está claro qué se quiere, pregunta antes de cambiar nada.
 - **No publiques sin orden explícita.** Publicar = merge/push a `main` (cada vez el sitio se actualiza en el hosting). Prepara el cambio, explica qué has hecho y espera a que la persona diga que lo publiques.
 - No abras el navegador ni webs externas sin permiso.
-- Antes de entregar un cambio: `npm install` y `npm run build` deben terminar **sin errores**. Puedes comprobar el sitio en tu propio entorno; capturas o vista previa solo si te las piden.
+- Antes de entregar un cambio: `npm install` y `npm run build` deben terminar **sin errores** y tienes que hacer la **revisión visual del punto 8**. Las capturas son parte de tu trabajo: no hace falta pedir permiso a Mar para hacerlas.
 - Un cambio = un tema. Explica en pocas palabras qué cambiaste y en qué página.
 
 ## 2. Conversaciones largas
@@ -44,3 +44,20 @@ Lee este archivo entero antes de cada tarea. Si una petición choca con estas re
 
 ## 7. Privacidad
 - No añadas scripts de terceros (estadísticas, píxeles, chats, widgets, mapas, fuentes de Google) sin aprobación de Kirill: afectan a la política de cookies.
+
+## 8. Revisión visual obligatoria (antes de cada commit y de cada publicación)
+Las personas solo miran el resultado final en la web publicada: tú tienes que verlo antes que nadie. No entregues nada que no hayas visto tú mismo.
+1. Compila (`npm run build`) y sirve `_site/` en local, por ejemplo `python3 -m http.server 8080 -d _site`.
+2. Haz capturas con un navegador headless (Playwright; si no está, instálalo con `npx playwright install chromium`) de **cada página modificada** y de la página principal:
+   - móvil: 390 × 844, página entera;
+   - escritorio: 1440 × 900, página entera.
+   Si el cambio toca menú, cabecera, pie o estilos comunes, revisa también todas las demás páginas.
+3. Mira tú mismo cada captura y comprueba:
+   - fotos estiradas, cortadas, pixeladas o que no cargan; vídeos sin portada (rectángulo negro);
+   - textos que se montan o se salen, botones tapados (por ejemplo por el botón flotante de WhatsApp), scroll horizontal en móvil;
+   - menú, cabecera y pie bien en móvil y en escritorio; formularios bien alineados;
+   - ningún texto interno o de trabajo a la vista: notas para Mar, «da aggiungere», «prototipo», «generata», «manca…», marcadores, lorem ipsum;
+   - cada punto de la petición está hecho entero, no a medias;
+   - consola del navegador sin errores.
+4. Si algo está mal, corrígelo y repite las capturas. Solo cuando todo esté bien: commit.
+5. En tu respuesta final indica en una línea qué páginas revisaste y en qué tamaños. Si no pudiste hacer capturas (sin navegador o sin red), dilo claramente y **no publiques**: nunca digas que está revisado si no lo has visto.
