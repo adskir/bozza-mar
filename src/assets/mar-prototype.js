@@ -90,4 +90,35 @@
       welcome.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
     }
   }
+  const booking = $("#v2PrivateBooking");
+  if (booking) {
+    const summary = $("#v2BookingSummary", booking);
+    const whatsappLink = $("#v2BookingWhatsapp", booking);
+    const checked = name => booking.querySelector(`input[name="${name}"]:checked`);
+    const updateBooking = () => {
+      const style = checked("stile");
+      const formula = checked("formula");
+      const day = checked("giorno");
+      const time = checked("fascia");
+      const items = [style?.dataset.summary, formula?.dataset.summary, day?.value, time?.value].filter(Boolean);
+      if (summary) summary.textContent = items.length ? items.join(" · ") : "Le tue preferenze appariranno qui.";
+      if (!whatsappLink) return;
+      const introduction = formula?.value === "Criolla Dance Experience"
+        ? "Vorrei ricevere informazioni sulla Criolla Dance Experience"
+        : formula?.value
+          ? `Vorrei prenotare ${formula.value}`
+          : "Vorrei informazioni su una lezione privata CRIOLLA PRIVATE";
+      const message = [
+        `Ciao Mar! ${introduction} a Bari.`,
+        `Stile: ${style?.value || "da definire"}.`,
+        `Formula: ${formula?.dataset.summary || "da scegliere"}.`,
+        `Giorno preferito: ${day?.value || "flessibile"}.`,
+        `Fascia oraria preferita: ${time?.value || "flessibile"}.`,
+        "So che giorno e orario sono preferenze; puoi verificare la sala e confermarmi su WhatsApp?"
+      ].join("\n");
+      whatsappLink.href = `https://wa.me/${booking.dataset.whatsapp}?text=${encodeURIComponent(message)}`;
+    };
+    booking.addEventListener("change", updateBooking);
+    updateBooking();
+  }
 })();
