@@ -165,8 +165,8 @@
     const updateBooking = () => {
       const style = checked("stile");
       const formula = checked("formula");
-      const day = checked("giorno");
-      const time = checked("fascia");
+      const day = $("select[name='giorno']", booking);
+      const time = $("select[name='fascia']", booking);
       const items = [style?.dataset.summary, formula?.dataset.summary, day?.value, time?.value].filter(Boolean);
       if (summary) summary.textContent = items.length ? items.join(" · ") : "Le tue preferenze appariranno qui.";
       if (!whatsappLink) return;
@@ -179,8 +179,8 @@
         `Ciao Mar! ${introduction} a Bari.`,
         `Stile: ${style?.value || "da definire"}.`,
         `Formula: ${formula?.dataset.summary || "da scegliere"}.`,
-        `Giorno preferito: ${day?.value || "flessibile"}.`,
-        `Fascia oraria preferita: ${time?.value || "flessibile"}.`,
+        `Giorno preferito: ${day?.value || "da concordare"}.`,
+        `Fascia oraria preferita: ${time?.value || "da concordare"}.`,
         "So che giorno e orario sono preferenze; puoi verificare la sala e confermarmi su WhatsApp?"
       ].join("\n");
       whatsappLink.href = `https://wa.me/${booking.dataset.whatsapp}?text=${encodeURIComponent(message)}`;

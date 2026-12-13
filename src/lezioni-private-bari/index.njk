@@ -15,7 +15,7 @@ description: "Una sessione personalizzata per lavorare su un obiettivo di danza 
     <header class="v2-booking-heading">
       <p class="v2-eyebrow v2-eyebrow-light">CRIOLLA PRIVATE · BARI</p>
       <h2 id="v2BookingTitle">Prenota la tua lezione</h2>
-      <p>Scegli in tre passaggi. Ti confermo tutto su WhatsApp.</p>
+      <p>Scegli stile, lezione e un momento comodo. Ti confermo tutto su WhatsApp.</p>
     </header>
     <form class="v2-booking-form" id="v2PrivateBooking" data-whatsapp="{{ site.whatsapp }}">
       <div class="v2-booking-steps" aria-label="Tre passaggi: stile, lezione, orario"><span class="is-current"><b>1</b> Stile</span><i aria-hidden="true"></i><span><b>2</b> Lezione</span><i aria-hidden="true"></i><span><b>3</b> Orario</span></div>
@@ -38,27 +38,23 @@ description: "Una sessione personalizzata per lavorare su un obiettivo di danza 
       </div>
       <div class="v2-booking-group" role="group" aria-labelledby="v2BookingTimeTitle">
         <h3 id="v2BookingTimeTitle">3. Quando ti è più comodo?</h3>
-        <p class="v2-booking-hint">Indica una preferenza: Mar verifica la sala e ti conferma l’orario.</p>
-        <div class="v2-booking-subtitle">GIORNO PREFERITO</div>
-        <div class="v2-booking-day-grid">
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Lunedì" required><span>Lunedì</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Martedì"><span>Martedì</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Mercoledì"><span>Mercoledì</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Giovedì"><span>Giovedì</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Venerdì"><span>Venerdì</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Sabato"><span>Sabato</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Domenica"><span>Domenica</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="giorno" value="Sono flessibile"><span>Sono flessibile</span></label>
-        </div>
-        <div class="v2-booking-subtitle">FASCIA ORARIA</div>
-        <div class="v2-booking-time-grid">
-          <label class="v2-booking-choice"><input type="radio" name="fascia" value="Mattina" required><span>Mattina</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="fascia" value="Pomeriggio"><span>Pomeriggio</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="fascia" value="Dopo il lavoro"><span>Dopo il lavoro</span></label>
-          <label class="v2-booking-choice"><input type="radio" name="fascia" value="Sono flessibile"><span>Sono flessibile</span></label>
+        <p class="v2-booking-hint">Sono preferenze: Mar controlla la sala e ti conferma l’orario.</p>
+        <div class="v2-booking-schedule-grid">
+          <label class="v2-booking-select-label"><span>GIORNO PREFERITO</span>
+            <select class="v2-booking-select" name="giorno" required>
+              <option value="" selected disabled>Scegli un giorno</option>
+              <option>Lunedì</option><option>Martedì</option><option>Mercoledì</option><option>Giovedì</option><option>Venerdì</option><option>Sabato</option><option>Domenica</option><option>Sono flessibile</option>
+            </select>
+          </label>
+          <label class="v2-booking-select-label"><span>FASCIA ORARIA</span>
+            <select class="v2-booking-select" name="fascia" required>
+              <option value="" selected disabled>Scegli una fascia</option>
+              <option>Mattina</option><option>Pomeriggio</option><option>Dopo il lavoro</option><option>Sono flessibile</option>
+            </select>
+          </label>
         </div>
       </div>
-      <div class="v2-booking-summary" aria-live="polite" aria-atomic="true"><small>RIEPILOGO</small><p id="v2BookingSummary">Scegli stile, formula e preferenze di orario.</p></div>
+      <div class="v2-booking-summary" aria-live="polite" aria-atomic="true"><small>RIEPILOGO</small><p id="v2BookingSummary">Le tue scelte appariranno qui.</p></div>
       <a class="v2-button v2-button-gold v2-booking-submit" id="v2BookingWhatsapp" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni per prenotare una lezione privata a Bari.' | waText }}" target="_blank" rel="noopener">Continua su WhatsApp <span aria-hidden="true">→</span></a>
       <p class="v2-booking-disclaimer">Il giorno e la fascia oraria sono preferenze. Mar verifica la sala e ti conferma la prenotazione su WhatsApp.</p>
     </form>
