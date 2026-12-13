@@ -15,9 +15,9 @@
     document.addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden) { close(); toggle.focus(); } });
   }
   const scenes = [
-    {name:"CRIOLLA PRIVATE", text:"Un obiettivo di danza, un incontro preparato intorno a te.", href:"/lezioni-private-bari/", link:"Scopri The Focus Session", note:"Video ufficiale di una lezione collettiva: manca ancora uno scatto di Criolla Private 1:1."},
-    {name:"CRIOLLA WEDDING", text:"Il vostro primo ballo, creato per raccontare la vostra storia.", href:"/primo-ballo-di-nozze/", link:"Scopri Criolla Wedding", note:"In attesa del video di una coppia che prova, qui compare temporaneamente il video della lezione di danza; non mostra un matrimonio. La foto della scheda è generata per il prototipo."},
-    {name:"CRIOLLA WORLD", text:"Un viaggio di danza, da vivere con attenzione a ogni dettaglio.", href:"/congressi-e-festival/", link:"Scopri Viaja con Mar — La Criolla", note:"In attesa del video di un congresso, qui compare temporaneamente il video della lezione di danza; non mostra un festival."}
+    {name:"CRIOLLA PRIVATE", text:"Un obiettivo di danza, un incontro preparato intorno a te.", href:"/lezioni-private-bari/", link:"Scopri The Focus Session"},
+    {name:"CRIOLLA WEDDING", text:"Il vostro primo ballo, creato per raccontare la vostra storia.", href:"/primo-ballo-di-nozze/", link:"Scopri Criolla Wedding"},
+    {name:"CRIOLLA WORLD", text:"Un viaggio di danza, da vivere con attenzione a ogni dettaglio.", href:"/congressi-e-festival/", link:"Scopri Viaja con Mar — La Criolla"}
   ];
   const picks = $$("[data-stage-select]");
   const name = $("#v2SceneName"), text = $("#v2SceneText"), link = $("#v2SceneLink"), note = $("#v2StageNote");
@@ -88,6 +88,23 @@
       timerId = setTimeout(close, 8000);
       skip.addEventListener("click", close, {once:true});
       welcome.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+    }
+  }
+  const header = $(".v2-header");
+  if (header) {
+    const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 10);
+    onScroll();
+    window.addEventListener("scroll", onScroll, {passive:true});
+  }
+  const form = $(".v2-form");
+  if (form) {
+    const q = new URLSearchParams(location.search);
+    const msg = q.has("inviato") ? "Grazie! Ho ricevuto la tua richiesta: ti risponderò personalmente al più presto."
+      : q.has("errore") ? "Qualcosa non ha funzionato. Riprova o scrivimi su WhatsApp." : "";
+    if (msg) {
+      const p = document.createElement("p");
+      p.className = "v2-form-msg"; p.setAttribute("role", "status"); p.textContent = msg;
+      form.before(p);
     }
   }
 })();
