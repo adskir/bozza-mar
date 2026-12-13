@@ -22,13 +22,13 @@
           <a href="/chi-sono/">CHI SONO</a>
         </nav>
       </div>
+      <a class="v2-header-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni.' | waText }}" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main id="contenuto">{{ content | safe }}</main>
   <footer class="v2-footer">
     <a class="v2-footer-logo" href="/"><img eleventy:ignore src="/assets/img/mar-la-criolla-{{ 'dark' if colorMode == 'dark' else 'light' }}.svg" alt="Mar La Criolla"></a>
     <p>Radici peruviane, cultura cubana, ritmo condiviso.</p>
-    <nav class="v2-social" aria-label="Social">{% for x in site.social %}{% if x.k != "wa" %}<a href="{{ x.u }}" target="_blank" rel="noopener">{{ x.n }}</a>{% endif %}{% endfor %}</nav>
     <p>© {{ '' | year }} Mar La Criolla · <a href="/privacy/">Privacy e cookie</a></p>
   </footer>
   <a class="v2-wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni sulle tue esperienze di danza.' | waText }}" target="_blank" rel="noopener" aria-label="Scrivi a Mar su WhatsApp">WhatsApp <span aria-hidden="true">↗</span></a>

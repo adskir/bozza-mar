@@ -76,21 +76,18 @@
     });
     start();
   }
-  const header = $(".v2-header");
-  if (header) {
-    const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 20);
-    onScroll();
-    window.addEventListener("scroll", onScroll, {passive:true});
-  }
-  const form = $(".v2-form");
-  if (form) {
-    const q = new URLSearchParams(location.search);
-    const msg = q.has("inviato") ? "Grazie! Ho ricevuto la tua richiesta: ti risponderò personalmente al più presto."
-      : q.has("errore") ? "Qualcosa non ha funzionato. Riprova o scrivimi su WhatsApp." : "";
-    if (msg) {
-      const p = document.createElement("p");
-      p.className = "v2-form-msg"; p.setAttribute("role", "status"); p.textContent = msg;
-      form.before(p);
+  const welcome = $("#v2Welcome"), skip = $("#v2WelcomeSkip");
+  if (welcome && skip) {
+    let timerId;
+    const close = () => {
+      welcome.hidden = true;
+      clearTimeout(timerId);
+    };
+    if (!reduced.matches) {
+      welcome.hidden = false;
+      timerId = setTimeout(close, 8000);
+      skip.addEventListener("click", close, {once:true});
+      welcome.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
     }
   }
 })();
