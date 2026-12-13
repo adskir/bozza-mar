@@ -107,4 +107,28 @@
       form.before(p);
     }
   }
+  const baseForm = $("#founders .v2-form");
+  if (baseForm && typeof HTMLDialogElement === "function") {
+    const dlg = document.createElement("dialog");
+    dlg.className = "v2-modal";
+    dlg.setAttribute("aria-labelledby", "v2ModalTitle");
+    dlg.innerHTML = '<button class="v2-modal-close" type="button" aria-label="Chiudi">×</button><p class="v2-eyebrow">Un primo passo, insieme</p><h2 id="v2ModalTitle">Raccontami cosa vorresti ballare.</h2>';
+    const f = baseForm.cloneNode(true);
+    dlg.appendChild(f);
+    document.body.appendChild(dlg);
+    const sel = f.querySelector("select[name=interesse]");
+    const close = () => dlg.close();
+    dlg.querySelector(".v2-modal-close").addEventListener("click", close);
+    dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
+    dlg.addEventListener("close", () => document.documentElement.classList.remove("v2-modal-open"));
+    $$('a[href="#founders"]').forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      const card = a.closest(".v2-service-card");
+      const want = card ? card.querySelector("h3")?.textContent.trim() : "";
+      if (sel) sel.value = [...sel.options].some(o => o.value === want) ? want : "";
+      document.documentElement.classList.add("v2-modal-open");
+      dlg.showModal();
+      if (window.matchMedia("(pointer: fine)").matches) f.querySelector("input[name=nome]")?.focus();
+    }));
+  }
 })();
