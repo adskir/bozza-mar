@@ -152,4 +152,9 @@
     reveal.forEach(el => io.observe(el));
     setTimeout(() => reveal.forEach(el => el.classList.add("is-in")), 6000);
   }
+  // Su telefono il bottone WhatsApp fisso non copre il bottone principale del primo schermo
+  const heroCta = $(".v2-hero-cta");
+  if (heroCta && "IntersectionObserver" in window) {
+    new IntersectionObserver(([en]) => document.documentElement.classList.toggle("v2-hide-wa", en.isIntersecting), {threshold: 0}).observe(heroCta);
+  }
 })();
