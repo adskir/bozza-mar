@@ -1426,3 +1426,32 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
   .v2-form-row{grid-template-columns:1fr}
   .v2-form .v2-button{justify-self:stretch;justify-content:center}
 }
+
+/* 13.12 richieste di Kirill (2): sezioni alternate blu / chiaro, immagini a tutta larghezza su telefono */
+.v2-testimonials{background:#F6EFE3;color:#3B2318}
+.v2-testimonials .v2-eyebrow{color:#7d5a1a}
+.v2-testimonials .v2-video-caption{color:#6B4A3A}
+.v2-for-who{background:#F6EFE3;color:#3B2318}
+.v2-for-who .v2-narrow-copy>p:last-child{color:#6B4A3A}
+.v2-experience{background:#F6EFE3;color:#3B2318}
+.v2-experience .v2-eyebrow{color:#7d5a1a}
+.v2-experience-deck{color:#6B4A3A}
+.v2-experience-price strong{color:#9a7420}
+.v2-experience-details{color:#F6EFE3}
+.v2-practice-note{background:#0F1D33;color:#F6EFE3}
+.v2-practice-note .v2-eyebrow-light{color:#D4A843}
+.v2-practice-note>p:not(.v2-eyebrow){color:#c5c0b5}
+.v2-practice-note .v2-button-burgundy{background:#D4A843;color:#0F1D33!important}
+.v2-wedding-intro{background:#1A2F52;color:#F6EFE3}
+.v2-wedding-intro .v2-eyebrow-light{color:#D4A843}
+.v2-wedding-intro>p:last-child{color:#d5d0c5}
+.v2-world-events+.v2-contact{background:#F6EFE3;color:#3B2318}
+.v2-world-events+.v2-contact .v2-eyebrow{color:#7d5a1a}
+@media(max-width:560px){
+  .v2-service-grid,.v2-video-grid{margin-left:-20px;margin-right:-20px}
+  .v2-video-caption{padding:0 20px}
+  .v2-quote-image,.v2-product-hero-image,.v2-about-portrait{margin-left:-22px;margin-right:-22px;max-width:none}
+  .v2-personal{padding-left:22px;padding-right:22px}
+  .v2-personal-image{margin-left:-22px;margin-right:-22px}
+}
+.v2-footer{border-top:1px solid rgba(212,168,67,.25)}
