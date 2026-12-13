@@ -1499,3 +1499,8 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 @media(max-width:560px){.v2-stage-copy h1{font-size:clamp(42px,12.2vw,54px);line-height:1.02}}
 .v2-wa-float{transition:opacity .3s ease,visibility .3s}
 @media(max-width:860px){.v2-hide-wa .v2-wa-float{opacity:0;visibility:hidden}}
+
+/* 13.12 richiesta di Kirill: animazione più visibile e attiva per tutti (anche con «riduci animazioni» del sistema) */
+.v2-anim .v2-reveal{opacity:0!important;transform:translateY(44px)!important;transition-property:opacity,transform!important;transition-duration:.95s!important;transition-timing-function:cubic-bezier(.22,.61,.36,1)!important;transition-delay:var(--d,0s)!important}
+.v2-anim .v2-reveal.is-in{opacity:1!important;transform:none!important}
+.v2-kicker::before,.v2-kicker::after{animation:v2Line 1s .35s cubic-bezier(.22,.61,.36,1) both!important}

@@ -139,12 +139,12 @@
   }
   // Animazione discreta: elementi che appaiono durante lo scroll (una volta sola). Senza JS tutto resta visibile.
   const reveal = $$(".v2-section-heading, .v2-service-card, .v2-quote-copy, .v2-quote-image, .v2-video-card, .v2-contact-form > *, .v2-price-card, .v2-includes, .v2-experience-copy, .v2-experience-details, .v2-wedding-card, .v2-world-option, .v2-world-event-card, .v2-facts-grid article, .v2-personal-copy, .v2-personal-image, .v2-narrow-copy, .v2-practice-note > *, .v2-wedding-intro > *, .v2-about-contact > *, .v2-wedding-contact > *");
-  if ("IntersectionObserver" in window && !reduced.matches && reveal.length) {
+  if ("IntersectionObserver" in window && reveal.length) {
     document.documentElement.classList.add("v2-anim");
     reveal.forEach(el => {
       el.classList.add("v2-reveal");
       const sibs = [...el.parentElement.children].filter(c => c.classList.contains("v2-reveal"));
-      el.style.transitionDelay = Math.min(sibs.indexOf(el), 4) * 90 + "ms";
+      el.style.setProperty("--d", Math.min(sibs.indexOf(el), 4) * 140 + "ms");
     });
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
