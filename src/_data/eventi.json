@@ -3,13 +3,17 @@
     "nome": "Timbeando y Mambo Festival",
     "luogo": "Santa Susanna, Spagna",
     "date": "5–7 marzo 2027",
-    "pass": "20 pass disponibili"
+    "pass": "20 pass disponibili",
+    "foto": "/foto/barcellona-spiaggia.jpg",
+    "fotoAlt": "La spiaggia di Barcellona al tramonto"
   },
   {
     "nome": "Mi Habana Baila Festival",
     "luogo": "Portorož, Slovenia",
     "date": "9–11 aprile 2027",
     "hotel": "Grand Hotel Bernardin ★★★★★",
-    "pass": "20 pass disponibili"
+    "pass": "20 pass disponibili",
+    "foto": "/foto/pirano-slovenia.jpg",
+    "fotoAlt": "Pirano e il mare Adriatico, sulla costa slovena vicino a Portorož"
   }
 ]

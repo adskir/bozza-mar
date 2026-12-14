@@ -1599,3 +1599,8 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
  .v2-wedding-answer-grid{grid-template-columns:1fr}
  .v2-wedding-note{align-items:flex-start;font-size:14px}
 }
+
+/* 14.12 richiesta di Mar: una foto per ogni congresso in Criolla World */
+.v2-event-photo{margin:calc(-1 * clamp(24px,4vw,48px)) calc(-1 * clamp(24px,4vw,48px)) 26px;height:clamp(200px,24vw,300px);overflow:hidden}
+.v2-event-photo img,.v2-event-photo picture{display:block;width:100%;height:100%;object-fit:cover}
+@media(hover:hover){.v2-event-photo img{transition:transform .6s ease}.v2-world-event-card:hover .v2-event-photo img{transform:scale(1.04)}}
