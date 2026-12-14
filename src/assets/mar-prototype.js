@@ -153,7 +153,7 @@
     setTimeout(() => reveal.forEach(el => el.classList.add("is-in")), 6000);
   }
   // Su telefono il bottone WhatsApp fisso non copre il bottone principale del primo schermo
-  const waSensitiveSections = $$(".v2-hero-cta, .v2-wedding-hero, .v2-wedding-action");
+  const waSensitiveSections = $$(".v2-hero-cta, .v2-wedding-hero, .v2-wedding-action, .v2-hero-actions");
   if (waSensitiveSections.length && "IntersectionObserver" in window) {
     const visibleSections = new Set();
     const waObserver = new IntersectionObserver(entries => {
@@ -191,6 +191,10 @@
       whatsappLink.href = `https://wa.me/${booking.dataset.whatsapp}?text=${encodeURIComponent(message)}`;
     };
     booking.addEventListener("change", updateBooking);
+    document.querySelectorAll("a[data-preselect]").forEach(link => link.addEventListener("click", () => {
+      const option = booking.querySelector(`input[name="formula"][value="${link.dataset.preselect}"]`);
+      if (option) { option.checked = true; updateBooking(); }
+    }));
     updateBooking();
   }
   const weddingEnquiry = $("#v2WeddingEnquiry");

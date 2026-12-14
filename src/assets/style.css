@@ -1607,3 +1607,17 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 
 /* 14.12 richiesta di Mar: Criolla Dance Experience, «Tutto ciò che include The Focus Session, in più» */
 .v2-experience-details .v2-includes-label{margin:4px 0 0;font-size:13px;font-weight:600;color:#D4A843}
+
+/* 14.12 CRIOLLA PRIVATE (lista approvata da Mar): due pulsanti nell'hero, fatti in evidenza, «Prenota» verso il modulo */
+.v2-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.v2-button-ghost{background:transparent;color:#F6EFE3!important;border-color:#D4A843}
+@media(hover:hover){.v2-button-ghost:hover{background:#D4A8431f}}
+.v2-private-facts{padding:56px clamp(20px,7vw,100px) 48px;background:#162844;border-top:1px solid #D4A84333}
+.v2-private-facts .v2-facts-grid{margin-bottom:18px}
+.v2-private-facts-link{text-align:center;margin:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.v2-private-facts-link a{color:#D4A843;text-decoration:none}
+.v2-section-cta,.v2-price-section .v2-section-cta{text-align:center;margin:34px 0 0}
+.v2-private-hero{min-height:0}
+.v2-private-hero .v2-product-hero-image{height:min(620px,calc(100vh - 200px));min-height:420px}
+.v2-private-hero .v2-product-hero-image img{min-height:0;height:100%;object-position:center 30%}
+@media(max-width:860px){.v2-private-hero .v2-product-hero-image{height:auto;min-height:0}.v2-private-hero .v2-product-hero-image img{aspect-ratio:3/2;object-position:center 22%}.v2-hero-actions .v2-button{width:100%;justify-content:center}.v2-private-facts{padding:34px 22px 30px}.v2-private-facts .v2-facts-grid article{padding:12px 0}}
