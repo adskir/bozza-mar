@@ -138,7 +138,7 @@
     }));
   }
   // Animazione discreta: elementi che appaiono durante lo scroll (una volta sola). Senza JS tutto resta visibile.
-  const reveal = $$(".v2-section-heading, .v2-service-card, .v2-quote-copy, .v2-quote-image, .v2-video-card, .v2-contact-form > *, .v2-price-card, .v2-includes, .v2-experience-copy, .v2-experience-details, .v2-wedding-card, .v2-world-option, .v2-world-event-card, .v2-facts-grid article, .v2-personal-copy, .v2-personal-image, .v2-narrow-copy, .v2-practice-note > *, .v2-wedding-intro > *, .v2-about-contact > *, .v2-wedding-contact > *");
+  const reveal = $$(".v2-section-heading, .v2-service-card, .v2-quote-copy, .v2-quote-image, .v2-video-card, .v2-contact-form > *, .v2-price-card, .v2-includes, .v2-experience-copy, .v2-experience-details, .v2-wedding-card, .v2-world-option, .v2-world-event-card, .v2-facts-grid article, .v2-personal-copy, .v2-personal-image, .v2-narrow-copy, .v2-practice-note > *, .v2-wedding-intro > *, .v2-about-contact > *, .v2-wedding-contact > *, .v2-private-hero .v2-product-hero-image, .v2-private-hero .v2-product-hero-copy > *, .v2-private-facts-link, .v2-booking-heading, .v2-booking-form > *");
   if ("IntersectionObserver" in window && reveal.length) {
     document.documentElement.classList.add("v2-anim");
     reveal.forEach(el => {
@@ -150,7 +150,8 @@
       if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
     }), {rootMargin: "0px 0px -8% 0px", threshold: 0.08});
     reveal.forEach(el => io.observe(el));
-    setTimeout(() => reveal.forEach(el => el.classList.add("is-in")), 6000);
+    // Rete di sicurezza: dopo 6 s mostra solo ciò che è già passato sullo schermo, il resto si anima allo scroll
+    setTimeout(() => reveal.forEach(el => { if (el.getBoundingClientRect().top < innerHeight) el.classList.add("is-in"); }), 6000);
   }
   // Su telefono il bottone WhatsApp fisso non copre il bottone principale del primo schermo
   const waSensitiveSections = $$(".v2-hero-cta, .v2-wedding-hero, .v2-wedding-action, .v2-hero-actions");

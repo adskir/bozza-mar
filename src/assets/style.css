@@ -1621,3 +1621,13 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-private-hero .v2-product-hero-image{height:min(620px,calc(100vh - 200px));min-height:420px}
 .v2-private-hero .v2-product-hero-image img{min-height:0;height:100%;object-position:80% 65%}
 @media(max-width:860px){.v2-private-hero .v2-product-hero-image{height:auto;min-height:0}.v2-private-hero .v2-product-hero-image img{aspect-ratio:3/2;object-position:center 65%}.v2-hero-actions .v2-button{width:100%;justify-content:center}.v2-private-facts{padding:34px 22px 30px}.v2-private-facts .v2-facts-grid article{padding:12px 0}}
+
+/* 14.12 CRIOLLA PRIVATE, giro 2: pulsante Experience con bordo pulsante, «Prenota» nelle card, skip-link solo da tastiera */
+.v2-button-ghost{border:1px solid #D4A843!important;animation:v2Pulse 2.6s ease-out infinite}
+@keyframes v2Pulse{0%{box-shadow:0 0 0 0 #D4A84399}70%{box-shadow:0 0 0 12px #D4A84300}100%{box-shadow:0 0 0 0 #D4A84300}}
+.v2-price-card{display:flex;flex-direction:column}
+.v2-price-cta{align-self:flex-start;margin-top:auto}
+.v2-price-card .v2-price-meta{margin-bottom:24px}
+.v2-skip:focus{top:-100px}
+.v2-skip:focus-visible{top:12px}
+@media(max-width:860px){.v2-price-cta{align-self:stretch;justify-content:center}}

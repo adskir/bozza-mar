@@ -10,7 +10,7 @@
   <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/montserrat-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/montserrat-latin-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v={{ build.v }}">
 </head>
 {% from "icons.njk" import icon %}<body class="v2-page v2-{{ colorMode }}">
   <a class="v2-skip" href="#contenuto">Vai al contenuto</a>
@@ -37,6 +37,6 @@
     <p>© {{ '' | year }} Mar La Criolla · <a href="/privacy/">Privacy e cookie</a></p>
   </footer>
   <a class="v2-wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni sulle tue esperienze di danza.' | waText }}" target="_blank" rel="noopener" aria-label="Scrivi a Mar su WhatsApp">WhatsApp <span aria-hidden="true">→</span></a>
-  <script src="/assets/mar-prototype.js" defer></script>
+  <script src="/assets/mar-prototype.js?v={{ build.v }}" defer></script>
 </body>
 </html>
