@@ -1631,3 +1631,13 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-skip:focus{top:-100px}
 .v2-skip:focus-visible{top:12px}
 @media(max-width:860px){.v2-price-cta{align-self:stretch;justify-content:center}}
+
+/* 14.12 CRIOLLA WEDDING (Kirill): menu scuro sulle pagine chiare dopo lo scroll, «Scegli» nelle card */
+.v2-logo .v2-logo-alt{display:none!important}
+.v2-light .v2-header.is-scrolled{background:rgba(15,29,51,.96)!important;color:#F6EFE3!important;box-shadow:0 4px 18px rgba(7,16,31,.35)!important}
+.v2-light .v2-header.is-scrolled .v2-logo img:first-child{display:none!important}
+.v2-light .v2-header.is-scrolled .v2-logo .v2-logo-alt{display:block!important}
+.v2-wedding-card{display:flex;flex-direction:column}
+.v2-wedding-cta{align-self:flex-start;margin-top:auto}
+.v2-wedding-card ul{margin-bottom:26px}
+@media(max-width:860px){.v2-wedding-cta{align-self:stretch;justify-content:center}}

@@ -138,7 +138,7 @@
     }));
   }
   // Animazione discreta: elementi che appaiono durante lo scroll (una volta sola). Senza JS tutto resta visibile.
-  const reveal = $$(".v2-section-heading, .v2-service-card, .v2-quote-copy, .v2-quote-image, .v2-video-card, .v2-contact-form > *, .v2-price-card, .v2-includes, .v2-experience-copy, .v2-experience-details, .v2-wedding-card, .v2-world-option, .v2-world-event-card, .v2-facts-grid article, .v2-personal-copy, .v2-personal-image, .v2-narrow-copy, .v2-practice-note > *, .v2-wedding-intro > *, .v2-about-contact > *, .v2-wedding-contact > *, .v2-private-hero .v2-product-hero-image, .v2-private-hero .v2-product-hero-copy > *, .v2-private-facts-link, .v2-booking-heading, .v2-booking-form > *");
+  const reveal = $$(".v2-section-heading, .v2-service-card, .v2-quote-copy, .v2-quote-image, .v2-video-card, .v2-contact-form > *, .v2-price-card, .v2-includes, .v2-experience-copy, .v2-experience-details, .v2-wedding-card, .v2-world-option, .v2-world-event-card, .v2-facts-grid article, .v2-personal-copy, .v2-personal-image, .v2-narrow-copy, .v2-practice-note > *, .v2-wedding-intro > *, .v2-about-contact > *, .v2-wedding-contact > *, .v2-private-hero .v2-product-hero-image, .v2-private-hero .v2-product-hero-copy > *, .v2-private-facts-link, .v2-booking-heading, .v2-booking-form > *, .v2-wedding-hero .v2-product-hero-image, .v2-wedding-hero .v2-product-hero-copy > *, .v2-wedding-action-heading, .v2-wedding-action-form > *");
   if ("IntersectionObserver" in window && reveal.length) {
     document.documentElement.classList.add("v2-anim");
     reveal.forEach(el => {
@@ -222,6 +222,10 @@
       whatsappLink.href = `https://wa.me/${weddingEnquiry.dataset.whatsapp}?text=${encodeURIComponent(message)}`;
     };
     weddingEnquiry.addEventListener("change", updateWeddingEnquiry);
+    document.querySelectorAll("a[data-percorso]").forEach(link => link.addEventListener("click", () => {
+      const option = weddingEnquiry.querySelector(`input[name="percorso"][value="${link.dataset.percorso}"]`);
+      if (option) { option.checked = true; updateWeddingEnquiry(); }
+    }));
     updateWeddingEnquiry();
   }
 })();
