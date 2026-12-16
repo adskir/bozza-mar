@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title }}</title>
 <meta name="description" content="{{ description }}">
-<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% if robots %}<meta name="robots" content="{{ robots }}">
+{% endif %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{{ L.locale }}">
 {% if alt %}<link rel="alternate" hreflang="{{ 'es' if lang == 'it' else 'it' }}" href="{{ site.url }}{{ alt }}"><link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ page.url }}">{% endif %}

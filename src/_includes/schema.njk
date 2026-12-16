@@ -1,0 +1,47 @@
+{#- Dati strutturati (schema.org) per Google, 16.12.2026. Solo fatti già pubblicati sul sito. -#}
+{%- set social = [] -%}
+{%- for x in site.social %}{% if x.k != "wa" %}{% set social = (social.push(x.u), social) %}{% endif %}{% endfor -%}
+{%- set graph = [
+  {
+    "@type": "WebSite", "@id": site.url + "/#website", "url": site.url + "/", "name": "Mar La Criolla", "inLanguage": "it-IT",
+    "publisher": {"@id": site.url + "/#business"}
+  },
+  {
+    "@type": "LocalBusiness", "@id": site.url + "/#business", "name": "Mar La Criolla", "url": site.url + "/",
+    "description": "Lezioni private di salsa, bachata e merengue e coreografie per il primo ballo di nozze a Bari.",
+    "image": site.url + "/assets/img/og-mar-2026.jpg", "logo": site.url + "/assets/img/apple-touch-icon.png",
+    "telephone": "+39 344 408 4291", "priceRange": "da 50 €",
+    "address": {"@type": "PostalAddress", "addressLocality": "Bari", "addressRegion": "Puglia", "addressCountry": "IT"},
+    "areaServed": {"@type": "City", "name": "Bari"},
+    "founder": {"@id": site.url + "/#mar"}, "sameAs": social
+  },
+  {
+    "@type": "Person", "@id": site.url + "/#mar", "name": "Marjorie Ricse", "alternateName": "Mar La Criolla",
+    "jobTitle": "Insegnante di salsa, bachata e timba", "url": site.url + "/chi-sono/",
+    "award": ["Bicampionessa internazionale di Timba, Timbeando Festival (2020, 2024)", "Campionessa internazionale online Ven Baila Cuba 2020"],
+    "knowsAbout": ["Salsa cubana", "Bachata", "Merengue", "Timba", "Folklore peruviano"],
+    "sameAs": social
+  }
+] -%}
+{%- if page.url == "/lezioni-private-bari/" -%}
+{%- set graph = (graph.push({
+    "@type": "Service", "name": "Lezioni private di salsa, bachata e merengue a Bari", "serviceType": "Lezioni di ballo private",
+    "provider": {"@id": site.url + "/#business"}, "areaServed": {"@type": "City", "name": "Bari"}, "url": site.url + page.url,
+    "offers": [
+      {"@type": "Offer", "name": "The Focus Session individuale, 60 minuti", "price": "50", "priceCurrency": "EUR"},
+      {"@type": "Offer", "name": "The Focus Session in duo, 60 minuti", "price": "65", "priceCurrency": "EUR"},
+      {"@type": "Offer", "name": "Criolla Dance Experience, 4 lezioni individuali in 4 settimane", "price": "390", "priceCurrency": "EUR"}
+    ]
+  }), graph) -%}
+{%- elif page.url == "/primo-ballo-di-nozze/" -%}
+{%- set graph = (graph.push({
+    "@type": "Service", "name": "Primo ballo di nozze a Bari", "serviceType": "Coreografia per il primo ballo di nozze",
+    "provider": {"@id": site.url + "/#business"}, "areaServed": {"@type": "City", "name": "Bari"}, "url": site.url + page.url,
+    "offers": [
+      {"@type": "Offer", "name": "Il Nostro Ballo", "price": "450", "priceCurrency": "EUR"},
+      {"@type": "Offer", "name": "La Nostra Storia", "price": "900", "priceCurrency": "EUR"},
+      {"@type": "Offer", "name": "La Gran Scena", "price": "1500", "priceCurrency": "EUR"}
+    ]
+  }), graph) -%}
+{%- endif %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": graph} | dump | safe }}</script>
