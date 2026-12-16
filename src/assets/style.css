@@ -1674,3 +1674,4 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-consent-btn[hidden]{display:none}
 @media(hover:hover){.v2-consent-btn:hover{background:#D4A84326}}
 @media(max-width:560px){.v2-consent{left:10px;right:10px;bottom:10px;width:auto;padding:22px 18px 18px}}
+.v2-legal h3{margin:22px 0 8px;font:600 12px/1.4 Montserrat,"Montserrat Fallback",Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7d5a1a}
