@@ -1,0 +1,8 @@
+{
+  "_nota": "Banner cookie e strumenti di misura. Il banner appare solo con banner=true. Compilare gli ID e poi attivare. Nessuno strumento viene caricato prima del consenso.",
+  "banner": false,
+  "ga4": "",
+  "gtm": "",
+  "clarity": "",
+  "metaPixel": ""
+}

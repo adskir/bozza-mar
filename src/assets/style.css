@@ -1656,3 +1656,21 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-legal-date{margin-top:36px;font-size:13px!important;color:#6B4A3A}
 .v2-legal-todo{background:#D4A84340;padding:1px 6px;font-weight:600}
 @media(max-width:860px){.v2-legal{padding:120px 22px 70px}}
+
+/* 16.12 Banner cookie (consenso.js): attivo solo con tracking.banner=true; «Rifiuta» e «Accetta» con lo stesso peso visivo */
+.v2-consent{position:fixed;left:20px;bottom:20px;z-index:1200;width:min(440px,calc(100vw - 40px));padding:26px 24px 22px;background:#0F1D33;color:#F6EFE3;border:1px solid #D4A84366;box-shadow:0 18px 50px rgba(7,16,31,.45);font-size:13px;line-height:1.6}
+.v2-consent[hidden]{display:none}
+.v2-consent-title{margin:0 0 8px;font:500 24px/1.2 "Cormorant Garamond","Cormorant Fallback",Georgia,serif}
+.v2-consent-text{margin:0 0 16px;color:#d9d3c7}
+.v2-consent-text a{color:#D4A843}
+.v2-consent-close{position:absolute;top:8px;right:10px;width:36px;height:36px;border:0;background:none;color:#F6EFE3;font-size:24px;line-height:1;cursor:pointer}
+.v2-consent-details{display:grid;gap:12px;margin:0 0 16px}
+.v2-consent-details label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.v2-consent-details input{margin-top:4px;accent-color:#D4A843;width:16px;height:16px;flex:none}
+.v2-consent-details b{display:block;color:#F6EFE3}
+.v2-consent-details span{color:#b9b4a8}
+.v2-consent-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.v2-consent-btn{justify-content:center;padding:13px 10px;cursor:pointer;background:transparent;color:#F6EFE3;border:1px solid #D4A843!important;font-family:Montserrat,"Montserrat Fallback",Arial,sans-serif}
+.v2-consent-btn[hidden]{display:none}
+@media(hover:hover){.v2-consent-btn:hover{background:#D4A84326}}
+@media(max-width:560px){.v2-consent{left:10px;right:10px;bottom:10px;width:auto;padding:22px 18px 18px}}

@@ -11,6 +11,7 @@
   <link rel="preload" href="/assets/fonts/montserrat-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/montserrat-latin-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css?v={{ build.v }}">
+  {% if tracking.banner %}<script src="/assets/consenso.js?v={{ build.v }}" data-ga4="{{ tracking.ga4 }}" data-gtm="{{ tracking.gtm }}" data-clarity="{{ tracking.clarity }}" data-pixel="{{ tracking.metaPixel }}"></script>{% endif %}
 </head>
 {% from "icons.njk" import icon %}<body class="v2-page v2-{{ colorMode }}">
   <a class="v2-skip" href="#contenuto">Vai al contenuto</a>
@@ -34,7 +35,7 @@
     <a class="v2-footer-logo" href="/"><img eleventy:ignore src="/assets/img/mar-la-criolla-{{ 'dark' if colorMode == 'dark' else 'light' }}.svg" alt="Mar La Criolla"></a>
     <p>Radici peruviane, cultura cubana, ritmo condiviso.</p>
     <nav class="v2-social" aria-label="Social">{% for x in site.social %}{% if x.k != "wa" %}<a href="{{ x.u }}" target="_blank" rel="noopener" aria-label="{{ x.n }}">{{ icon(x.k) }}</a>{% endif %}{% endfor %}</nav>
-    <p>© {{ '' | year }} Mar La Criolla · <a href="/privacy/">Privacy e cookie</a></p>
+    <p>© {{ '' | year }} Mar La Criolla · <a href="/privacy/">Privacy e cookie</a>{% if tracking.banner %} · <a href="/privacy/#cookie" data-consent-open>Preferenze cookie</a>{% endif %}</p>
   </footer>
   <a class="v2-wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni sulle tue esperienze di danza.' | waText }}" target="_blank" rel="noopener" aria-label="Scrivi a Mar su WhatsApp">WhatsApp <span aria-hidden="true">→</span></a>
   <script src="/assets/mar-prototype.js?v={{ build.v }}" defer></script>
