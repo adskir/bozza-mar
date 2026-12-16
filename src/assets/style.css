@@ -1641,3 +1641,18 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-wedding-cta{align-self:flex-start;margin-top:auto}
 .v2-wedding-card ul{margin-bottom:26px}
 @media(max-width:860px){.v2-wedding-cta{align-self:stretch;justify-content:center}}
+
+/* 16.12 Privacy e cookie nel nuovo design (Kirill); .v2-legal-todo evidenzia i dati di Mar ancora da completare */
+.v2-legal{padding:150px clamp(22px,7vw,100px) 90px;background:#F6EFE3;color:#3B2318}
+.v2-legal-inner{max-width:760px;margin:0 auto}
+.v2-legal .v2-eyebrow{color:#7d5a1a}
+.v2-legal h1{font:500 clamp(40px,6vw,62px)/1.05 "Cormorant Garamond","Cormorant Fallback",Georgia,serif;margin:0 0 22px}
+.v2-legal h2{font:500 clamp(24px,3vw,30px)/1.2 "Cormorant Garamond","Cormorant Fallback",Georgia,serif;margin:42px 0 12px;color:#5E1626}
+.v2-legal p,.v2-legal li{font-size:15px;line-height:1.75}
+.v2-legal ul{padding-left:20px;margin:0 0 14px}
+.v2-legal li{margin-bottom:8px}
+.v2-legal a{color:#5E1626}
+.v2-legal-lead{font-size:17px!important;color:#6B4A3A}
+.v2-legal-date{margin-top:36px;font-size:13px!important;color:#6B4A3A}
+.v2-legal-todo{background:#D4A84340;padding:1px 6px;font-weight:600}
+@media(max-width:860px){.v2-legal{padding:120px 22px 70px}}
