@@ -100,6 +100,9 @@
       welcome.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
     }
   }
+  // Lo skip-link non resta in evidenza dopo un ridimensionamento della finestra (es. uscita dalla modalità telefono)
+  const skipLink = $(".v2-skip");
+  if (skipLink) window.addEventListener("resize", () => { if (document.activeElement === skipLink) skipLink.blur(); });
   const header = $(".v2-header");
   if (header) {
     const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 10);
