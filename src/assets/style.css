@@ -1678,3 +1678,11 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 
 /* 16.12 Skip-link: testo leggibile (prima era crema su crema) e visibile solo con la tastiera */
 .v2-skip,.v2-skip:visited{color:#3B2318!important;font:600 12px/1 Montserrat,"Montserrat Fallback",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;outline:2px solid #D4A843;outline-offset:2px}
+
+/* 16.12 Banner cookie compatto (Kirill): una riga di testo, tre pulsanti uguali in fila */
+.v2-consent{width:min(420px,calc(100vw - 40px));padding:16px 16px 14px;font-size:12px;line-height:1.5}
+.v2-consent-text{margin:0 0 12px}
+.v2-consent-details{gap:8px;margin:0 0 12px}
+.v2-consent-actions{grid-template-columns:repeat(3,1fr);gap:6px}
+.v2-consent-btn{display:flex;align-items:center;justify-content:center;padding:10px 6px;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:560px){.v2-consent{left:0;right:0;bottom:0;width:auto;padding:12px 14px calc(12px + env(safe-area-inset-bottom));border-left:0;border-right:0;border-bottom:0}}

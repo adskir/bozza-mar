@@ -75,19 +75,17 @@
     box.className = "v2-consent"; box.hidden = true;
     box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "false"); box.setAttribute("aria-labelledby", "v2ConsentTitle");
     box.innerHTML = `
-      <button class="v2-consent-close" type="button" data-c="reject" aria-label="Chiudi e rifiuta i cookie non necessari">×</button>
-      <p class="v2-consent-title" id="v2ConsentTitle">Cookie e privacy</p>
-      <p class="v2-consent-text">Usiamo cookie tecnici per far funzionare il sito e, solo con il tuo consenso, strumenti di statistica e marketing per capire come migliorarlo. Puoi cambiare idea in ogni momento dal link «Preferenze cookie» in fondo alla pagina. <a href="/privacy/">Leggi l’informativa</a>.</p>
+      <p class="v2-consent-text" id="v2ConsentTitle">Usiamo cookie di statistica e marketing solo con il tuo consenso. <a href="/privacy/#cookie">Informativa</a></p>
       <div class="v2-consent-details" hidden>
-        <label><input type="checkbox" checked disabled> <span><b>Necessari</b> Sempre attivi: servono a far funzionare il sito e a ricordare la tua scelta.</span></label>
-        <label><input type="checkbox" name="stat"> <span><b>Statistiche</b> Ci aiutano a capire quali pagine vengono visitate (per esempio Google Analytics, Microsoft Clarity).</span></label>
-        <label><input type="checkbox" name="mkt"> <span><b>Marketing</b> Misurano l’efficacia delle pubblicità (per esempio Meta, Google Ads).</span></label>
+        <label><input type="checkbox" checked disabled> <span><b>Necessari</b> Sempre attivi: ricordano la tua scelta.</span></label>
+        <label><input type="checkbox" name="stat"> <span><b>Statistiche</b> Google Analytics, Microsoft Clarity.</span></label>
+        <label><input type="checkbox" name="mkt"> <span><b>Marketing</b> Pixel di Meta, Google Ads.</span></label>
       </div>
       <div class="v2-consent-actions">
-        <button class="v2-button v2-consent-btn" type="button" data-c="reject">Rifiuta</button>
-        <button class="v2-button v2-consent-btn" type="button" data-c="more">Personalizza</button>
-        <button class="v2-button v2-consent-btn" type="button" data-c="save" hidden>Salva le scelte</button>
-        <button class="v2-button v2-consent-btn" type="button" data-c="accept">Accetta tutto</button>
+        <button class="v2-consent-btn" type="button" data-c="reject">Rifiuta</button>
+        <button class="v2-consent-btn" type="button" data-c="more">Personalizza</button>
+        <button class="v2-consent-btn" type="button" data-c="save" hidden>Salva</button>
+        <button class="v2-consent-btn" type="button" data-c="accept">Accetta</button>
       </div>`;
     box.addEventListener("click", e => {
       const a = e.target.closest("[data-c]"); if (!a) return;
