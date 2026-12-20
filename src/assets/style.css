@@ -1686,3 +1686,20 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-consent-actions{grid-template-columns:repeat(3,1fr);gap:6px}
 .v2-consent-btn{display:flex;align-items:center;justify-content:center;padding:10px 6px;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:560px){.v2-consent{left:0;right:0;bottom:0;width:auto;padding:12px 14px calc(12px + env(safe-area-inset-bottom));border-left:0;border-right:0;border-bottom:0}}
+
+/* 20.12 foto di Mar (16.12) su CRIOLLA PRIVATE: copertina con Tonio, ritratto nei fatti, foto della sala */
+.v2-private-hero .v2-product-hero-image img{object-position:center 25%}
+.v2-private-facts-ritratto{display:grid;grid-template-columns:minmax(200px,280px) minmax(0,780px);justify-content:center;gap:clamp(24px,5vw,64px);align-items:center}
+.v2-private-facts-ritratto .v2-facts-grid strong{white-space:nowrap;font-size:clamp(26px,3vw,38px)}
+.v2-private-ritratto img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;display:block}
+.v2-private-sala{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;padding:0;background:#162844;color:#F6EFE3;border-top:1px solid #D4A84333}
+.v2-private-sala-photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+.v2-private-sala-copy{padding:40px clamp(22px,5vw,72px)}
+.v2-private-sala-copy p:last-child{color:#cfc8b8}
+@media(max-width:860px){
+ .v2-private-hero .v2-product-hero-image img{aspect-ratio:4/5;object-position:center 20%}
+ .v2-private-facts-ritratto{grid-template-columns:1fr}
+ .v2-private-ritratto{max-width:300px;margin:0 auto}
+ .v2-private-sala{grid-template-columns:1fr}
+ .v2-private-sala-copy{padding:30px 22px 36px}
+}
