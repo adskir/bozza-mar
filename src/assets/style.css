@@ -1748,3 +1748,13 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
  .v2-private-metodo{background:#1A2F52}
  #experience .v2-experience-details{margin:0 -22px;padding:44px 22px 50px}
 }
+/* 22.12 richiesta di Kirill: card di The Focus Session più leggibili */
+#focus .v2-price-card .v2-price-label{font-size:14px;font-weight:700;letter-spacing:.1em;color:#6b4a10}
+#focus .v2-price-card h3{margin:12px 0 14px;font-size:34px;font-weight:600;line-height:1.15}
+#focus .v2-price-card .v2-price{font-size:58px;font-weight:600}
+#focus .v2-price-card .v2-price-meta{margin-top:12px;font-size:15px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1.5;color:#3B2318}
+#focus .v2-price-card .v2-button{font-size:13px}
+@media(max-width:860px){
+ #focus .v2-price-card{padding:30px 24px}
+ #focus .v2-price-card h3{font-size:31px}
+}
