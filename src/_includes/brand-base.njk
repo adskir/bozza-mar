@@ -53,7 +53,7 @@
     <nav class="v2-social" aria-label="Social">{% for x in site.social %}{% if x.k != "wa" %}<a href="{{ x.u }}" target="_blank" rel="noopener" aria-label="{{ x.n }}">{{ icon(x.k) }}</a>{% endif %}{% endfor %}</nav>
     <p>© {{ '' | year }} Mar La Criolla · <a href="/privacy/">Privacy e cookie</a>{% if tracking.banner %} · <a href="/privacy/#cookie" data-consent-open>Preferenze cookie</a>{% endif %}</p>
   </footer>
-  <a class="v2-wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni sulle tue esperienze di danza.' | waText }}" target="_blank" rel="noopener" aria-label="Scrivi a Mar su WhatsApp">WhatsApp <span aria-hidden="true">→</span></a>
+  <a class="v2-wa-float" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Ciao Mar! Vorrei informazioni sulle tue esperienze di danza.' | waText }}" target="_blank" rel="noopener" aria-label="Scrivi a Mar su WhatsApp">{{ icon("wa") | safe }}<span>WhatsApp</span><span class="v2-wa-arrow" aria-hidden="true">→</span></a>
   <script src="/assets/mar-prototype.js?v={{ build.v }}" defer></script>
 </body>
 </html>
