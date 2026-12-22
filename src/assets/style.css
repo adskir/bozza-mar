@@ -1793,6 +1793,17 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-experience-launch-copy{display:flex;align-items:baseline;gap:10px;margin:0;color:#F6EFE3;font-size:14px;font-weight:600;line-height:1.35}
 .v2-experience-launch-copy strong{font:500 42px/1 "Cormorant Garamond","Cormorant Fallback",Georgia,serif;color:#E3AC35}
 @media(max-width:860px){.v2-experience-launch{margin:20px 0 16px;padding:13px 15px}.v2-experience-launch-copy{font-size:13px}}
+/* 22.12 richiesta di Mar: rende leggibile in tre passaggi il percorso Experience */
+.v2-experience-groups{display:grid;gap:20px;margin-top:22px}
+.v2-experience-groups>section{padding-top:16px;border-top:1px solid #D4A8434D}
+.v2-experience-groups h4{display:flex;align-items:baseline;gap:8px;margin:0 0 10px;font-size:13px;line-height:1.55;font-weight:600;color:#F6EFE3}
+.v2-experience-groups h4 span{flex:none;font:500 25px/1 "Cormorant Garamond","Cormorant Fallback",Georgia,serif;color:#E3AC35}
+.v2-experience-groups ul{display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.v2-experience-groups li{position:relative;padding-left:17px;font-size:13px;line-height:1.55;color:#e0d9ce}
+.v2-experience-groups li::before{content:"";position:absolute;left:1px;top:.65em;width:5px;height:5px;border-radius:50%;background:#D4A843}
+.v2-experience-groups li small{display:block;margin-top:3px;color:#b9b4a8;font-size:11px;line-height:1.5}
+.v2-experience-footnote{margin:12px 0 0;padding-left:17px;color:#b9b4a8;font-size:11px;line-height:1.5}
+@media(max-width:860px){.v2-experience-groups{gap:17px;margin-top:18px}.v2-experience-groups>section{padding-top:14px}.v2-experience-groups h4{font-size:12px}.v2-experience-groups li{font-size:12px}}
 
 /* 22.12 Home: i pulsanti portano alle pagine, WhatsApp resta come link discreto */
 .v2-contact>p.v2-contact-wa:not(.v2-eyebrow){margin:26px 0 0;font-size:14px}
