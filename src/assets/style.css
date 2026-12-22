@@ -1787,6 +1787,12 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
  #focus .v2-focus-steps article,#focus .v2-focus-steps article:first-child{padding:0 0 0 18px;border-left:1px solid #D4A84366}
  #focus .v2-focus-steps h4{margin-bottom:7px}
 }
+/* 22.12 richiesta di Mar: evidenzia l'edizione di lancio di Criolla Dance Experience */
+.v2-experience-launch{margin:24px 0 18px;padding:14px 18px;background:#14273A;border-left:3px solid #D4A843}
+.v2-experience-launch .v2-eyebrow{margin:0 0 3px;color:#E3AC35;font-size:10px;letter-spacing:.14em}
+.v2-experience-launch-copy{display:flex;align-items:baseline;gap:10px;margin:0;color:#F6EFE3;font-size:14px;font-weight:600;line-height:1.35}
+.v2-experience-launch-copy strong{font:500 42px/1 "Cormorant Garamond","Cormorant Fallback",Georgia,serif;color:#E3AC35}
+@media(max-width:860px){.v2-experience-launch{margin:20px 0 16px;padding:13px 15px}.v2-experience-launch-copy{font-size:13px}}
 
 /* 22.12 Home: i pulsanti portano alle pagine, WhatsApp resta come link discreto */
 .v2-contact>p.v2-contact-wa:not(.v2-eyebrow){margin:26px 0 0;font-size:14px}
