@@ -1740,3 +1740,11 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 #focus .v2-price-card h3,#focus .v2-price-card .v2-price{color:#14273A}
 #focus .v2-price-card .v2-price-label{color:#7d5a1a}
 #focus .v2-price-card .v2-price-meta{color:#6B4A3A}
+/* 22.12 richiesta di Kirill: su telefono «Il tempo insieme comprende» e «Nel percorso trovi» a tutta larghezza */
+@media(max-width:860px){
+ #focus{padding-bottom:0}
+ #focus .v2-includes{margin:38px -20px 0;padding:44px 20px 50px}
+ #experience{padding-left:22px;padding-right:22px;padding-bottom:0}
+ .v2-private-metodo{background:#1A2F52}
+ #experience .v2-experience-details{margin:0 -22px;padding:44px 22px 50px}
+}
