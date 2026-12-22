@@ -1758,3 +1758,9 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
  #focus .v2-price-card{padding:30px 24px}
  #focus .v2-price-card h3{font-size:31px}
 }
+/* 22.12 richiesta di Kirill: filo chiaro tra due blocchi blu vicini su Private */
+.v2-private-facts{border-top:1px solid #E3CB8FA6}
+.v2-private-metodo{border-top:0}
+@media(max-width:860px){
+ #focus .v2-includes,.v2-private-metodo{border-top:1px solid #E3CB8FA6}
+}
