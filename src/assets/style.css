@@ -1787,3 +1787,8 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
  #focus .v2-focus-steps article,#focus .v2-focus-steps article:first-child{padding:0 0 0 18px;border-left:1px solid #D4A84366}
  #focus .v2-focus-steps h4{margin-bottom:7px}
 }
+
+/* 22.12 Home: i pulsanti portano alle pagine, WhatsApp resta come link discreto */
+.v2-contact>p.v2-contact-wa:not(.v2-eyebrow){margin:26px 0 0;font-size:14px}
+.v2-contact-wa a{display:inline-block;padding:8px 4px;color:inherit;text-decoration:underline;text-underline-offset:4px}
+.v2-contact-wa a:hover,.v2-contact-wa a:focus-visible{color:#E3CB8F}
