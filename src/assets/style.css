@@ -1735,3 +1735,8 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
  .v2-private-metodo-sala{padding:28px 22px 44px}
  .v2-private-metodo h3{margin-top:0;padding-top:0;border-top:0}
 }
+/* 22.12 richiesta di Kirill: card di The Focus Session chiare sullo sfondo blu */
+#focus .v2-price-card{background:#F6EFE3;color:#14273A;border-color:#D4A843}
+#focus .v2-price-card h3,#focus .v2-price-card .v2-price{color:#14273A}
+#focus .v2-price-card .v2-price-label{color:#7d5a1a}
+#focus .v2-price-card .v2-price-meta{color:#6B4A3A}
