@@ -1764,3 +1764,5 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 @media(max-width:860px){
  #focus .v2-includes,.v2-private-metodo{border-top:1px solid #E3CB8FA6}
 }
+/* 22.12 richiesta di Mar: frase in evidenza accanto al ritratto su Private */
+.v2-private-facts-body .v2-private-slogan{margin:0 0 36px;text-align:center;font:500 clamp(27px,2.7vw,38px)/1.25 "Cormorant Garamond","Cormorant Fallback",Georgia,serif;color:#F6EFE3;text-wrap:balance}
