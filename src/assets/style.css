@@ -1772,9 +1772,11 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 #focus .v2-focus-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
 #focus .v2-focus-steps article{padding:4px clamp(18px,2.5vw,32px);border-left:1px solid #D4A8434D}
 #focus .v2-focus-steps article:first-child{padding-left:0;border-left:0}
-#focus .v2-focus-steps h4{margin:0 0 14px;font-size:15px;line-height:1.4;font-weight:700;color:#E3AC35}
-#focus .v2-focus-steps h4::before{content:"✦";margin-right:9px;color:#E3AC35}
-#focus .v2-focus-steps p{margin:0;color:#e0d9ce;font-size:14px;line-height:1.8}
+#focus .v2-focus-steps h4{margin:0 0 16px;font-size:15px;line-height:1.45;font-weight:700;color:#F6EFE3}
+#focus .v2-focus-number{display:block;margin-bottom:8px;font-size:13px;letter-spacing:.12em;color:#E3AC35}
+#focus .v2-focus-points{display:grid;gap:10px;list-style:none;padding:0;margin:0}
+#focus .v2-focus-points li{position:relative;padding-left:14px;color:#e0d9ce;font-size:14px;line-height:1.65}
+#focus .v2-focus-points li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:#E3AC35}
 @media(max-width:860px){
  #focus .v2-focus-includes{padding:38px 22px 42px}
  #focus .v2-focus-includes>h3{margin-bottom:26px}
