@@ -1818,9 +1818,9 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 @media (max-width:600px){.v2-presto{font-size:14px;padding:10px 12px;margin-bottom:16px}}
 .v2-light .v2-presto{background:#fff;color:#3B2318;border-color:#DDB340;box-shadow:0 6px 20px rgba(59,35,24,.08);-webkit-backdrop-filter:none;backdrop-filter:none}
 .v2-light .v2-presto-text a{color:#8A5A12}
-.v2-presto-bar{position:fixed;left:0;right:0;z-index:19;display:flex;justify-content:center;align-items:center;gap:12px;padding:6px 16px;background:#111;border-bottom:1px solid rgba(221,179,64,.6);font-size:14px;line-height:1.3}
-.v2-presto-bar[hidden]{display:none}
-.v2-presto-bar .v2-presto-tag{font-size:11px;padding:2px 9px}
-.v2-presto-bar a{color:#DDB340;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
-.v2-light .v2-presto-bar{background:#fff;border-bottom-color:#DDB340}
-.v2-light .v2-presto-bar a{color:#8A5A12}
+.v2-presto-bar{position:fixed;left:0;right:0;z-index:19;background:#DDB340;color:#111;border-top:1px solid rgba(0,0,0,.12);box-shadow:0 4px 14px rgba(0,0,0,.18);padding:10px clamp(16px,5vw,70px);text-align:center;font-size:15px;line-height:1.4}
+.v2-presto-bar p{margin:0}
+.v2-presto-bar b{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.v2-presto-bar a{color:#111;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.has-presto .v2-presto{display:none}
+@media (max-width:600px){.v2-presto-bar{font-size:14px;padding:8px 14px}}
