@@ -104,5 +104,14 @@
     const c = read();
     if (c) apply(c); else show(false);
   };
+  // Clic su WhatsApp → evento nel dataLayer per GTM (GA4/Ads lo leggono solo dopo il consenso).
+  // lead_form: "private" o "wedding" se il clic arriva dal modulo di prenotazione, altrimenti "".
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest('a[href*="wa.me/"]'); if (!a) return;
+    const form = a.id === "v2BookingWhatsapp" ? "private" : a.id === "v2WeddingWhatsapp" ? "wedding" : "";
+    const where = a.closest("[id], section, header, footer");
+    dataLayer.push({event: "whatsapp_click", lead_form: form, link_location: where ? (where.id || where.className.split(" ")[0] || where.tagName.toLowerCase()) : "", page_path: location.pathname});
+  });
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
