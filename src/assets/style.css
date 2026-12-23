@@ -1810,3 +1810,11 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-contact>p.v2-contact-wa:not(.v2-eyebrow){margin:26px 0 0;font-size:14px}
 .v2-contact-wa a{display:inline-block;padding:8px 4px;color:inherit;text-decoration:underline;text-underline-offset:4px}
 .v2-contact-wa a:hover,.v2-contact-wa a:focus-visible{color:#E3CB8F}
+
+/* Avviso "Presto disponibile" su Wedding e World (23.12) */
+.v2-presto{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 22px;padding:10px 16px;border:1px solid rgba(221,179,64,.7);border-radius:14px;background:rgba(17,17,17,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#F7F4EC;font-size:15px;line-height:1.45;max-width:560px}
+.v2-presto-tag{flex:none;padding:3px 10px;border-radius:999px;background:#DDB340;color:#111;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.v2-presto-text a{color:#DDB340;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:600px){.v2-presto{font-size:14px;padding:10px 12px;margin-bottom:16px}}
+.v2-light .v2-presto{background:#fff;color:#3B2318;border-color:#DDB340;box-shadow:0 6px 20px rgba(59,35,24,.08);-webkit-backdrop-filter:none;backdrop-filter:none}
+.v2-light .v2-presto-text a{color:#8A5A12}
