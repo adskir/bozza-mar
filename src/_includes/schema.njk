@@ -41,7 +41,7 @@
       {"@type": "Offer", "name": "Il Nostro Ballo", "price": "450", "priceCurrency": "EUR"},
       {"@type": "Offer", "name": "La Nostra Storia", "price": "900", "priceCurrency": "EUR"},
       {"@type": "Offer", "name": "La Gran Scena", "price": "1500", "priceCurrency": "EUR"}
-    ]
+    ] if site.prezziWedding else undefined
   }), graph) -%}
 {%- endif %}
   <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": graph} | dump | safe }}</script>
