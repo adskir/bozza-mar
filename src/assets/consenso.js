@@ -8,6 +8,22 @@
   window.gtag = window.gtag || function () { dataLayer.push(arguments); };
   gtag("consent", "default", {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", functionality_storage: "granted", security_storage: "granted", wait_for_update: 500});
 
+  // 25.12 Dispositivi interni (Mar, Kirill): /?interno=1 esclude questo browser dalle statistiche, /?interno=0 lo riattiva.
+  const INTERNAL_KEY = "mlc-interno";
+  let internal = false, internalNotice = "";
+  try { internal = localStorage.getItem(INTERNAL_KEY) === "1"; } catch (e) {}
+  const url = new URL(location.href), flag = url.searchParams.get("interno");
+  if (flag === "1" || flag === "0") {
+    try {
+      if (flag === "1") localStorage.setItem(INTERNAL_KEY, "1"); else localStorage.removeItem(INTERNAL_KEY);
+      internal = flag === "1";
+      internalNotice = internal ? "✓ Dispositivo escluso dalle statistiche" : "✓ Statistiche riattivate su questo dispositivo";
+    } catch (e) { internalNotice = "Impossibile salvare: il browser blocca la memoria locale"; }
+    // Tolgo il parametro dall'indirizzo, così non viene condiviso per errore.
+    url.searchParams.delete("interno");
+    history.replaceState(history.state, "", url);
+  }
+
   const read = () => {
     try {
       const c = JSON.parse(localStorage.getItem(KEY) || "null");
@@ -24,7 +40,7 @@
       ad_user_data: c.mkt ? "granted" : "denied",
       ad_personalization: c.mkt ? "granted" : "denied"
     });
-    if (!c.stat && !c.mkt) return;
+    if (internal || (!c.stat && !c.mkt)) return;
     if (cfg.gtm && !loaded.gtm) {
       loaded.gtm = true;
       dataLayer.push({"gtm.start": Date.now(), event: "gtm.js"});
@@ -99,7 +115,15 @@
     document.body.appendChild(box);
   };
 
+  const showInternalNotice = () => {
+    const n = document.createElement("p");
+    n.className = "v2-internal-notice"; n.setAttribute("role", "status"); n.textContent = internalNotice;
+    document.body.appendChild(n);
+    setTimeout(() => n.remove(), 10000);
+  };
+
   const start = () => {
+    if (internalNotice) showInternalNotice();
     document.querySelectorAll("[data-consent-open]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); show(true); }));
     const c = read();
     if (c) apply(c); else show(false);

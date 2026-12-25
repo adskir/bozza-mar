@@ -1824,3 +1824,6 @@ body.v2-page{margin:0;background:#0F1D33;color:#F6EFE3;font:400 16px/1.7 Montser
 .v2-presto-bar a{color:#111;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .has-presto .v2-presto{display:none}
 @media (max-width:600px){.v2-presto-bar{font-size:14px;padding:8px 14px}}
+
+/* 25.12 Conferma per i dispositivi interni (/?interno=1 e /?interno=0), visibile 10 secondi */
+.v2-internal-notice{position:fixed;top:96px;left:50%;transform:translateX(-50%);z-index:1000;box-sizing:border-box;width:max-content;max-width:calc(100vw - 32px);margin:0;padding:14px 20px;border-radius:12px;background:#FAF5F1;color:#10182B;font-size:16px;line-height:1.4;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.35)}
